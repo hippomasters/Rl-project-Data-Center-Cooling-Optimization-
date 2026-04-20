@@ -1,0 +1,842 @@
+12.1s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.1s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.1s 3 0.00s - to python to disable frozen modules.
+12.1s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.9s 7 0.00s - to python to disable frozen modules.
+12.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+18.7s 9 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/12.8 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [91m━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━[0m [32m6.0/12.8 MB[0m [31m180.5 MB/s[0m eta [36m0:00:01[0m[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━[0m [32m10.7/12.8 MB[0m [31m166.2 MB/s[0m eta [36m0:00:01[0m[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m [32m12.8/12.8 MB[0m [31m164.5 MB/s[0m eta [36m0:00:01[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m12.8/12.8 MB[0m [31m84.6 MB/s[0m eta [36m0:00:00[0m
+18.7s 10 [?25h[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/187.5 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m187.5/187.5 kB[0m [31m13.8 MB/s[0m eta [36m0:00:00[0m
+30.3s 11 [?25hPyTorch  : 2.10.0+cu128
+30.3s 12 GPU      : Tesla T4  (15.6 GB)
+30.3s 13 Device   : cuda | CPU cores: 4
+30.3s 14 🔬 FULL RUN | PPO:1,000,000 | Off-policy:500,000 | n_envs(PPO)=4
+38.1s 15 2026-04-19 16:11:47.437125: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+38.1s 16 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+38.1s 17 E0000 00:00:1776615107.830409      23 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+38.1s 18 E0000 00:00:1776615107.945620      23 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+38.1s 19 W0000 00:00:1776615108.943346      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.1s 20 W0000 00:00:1776615108.943390      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.1s 21 W0000 00:00:1776615108.943393      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.1s 22 W0000 00:00:1776615108.943395      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 23 2026-04-19 16:11:47.437125: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+38.3s 24 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+38.3s 25 E0000 00:00:1776615107.830409      23 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+38.3s 26 E0000 00:00:1776615107.945620      23 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+38.3s 27 W0000 00:00:1776615108.943346      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 28 W0000 00:00:1776615108.943390      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 29 W0000 00:00:1776615108.943393      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 30 W0000 00:00:1776615108.943395      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 31 
+38.3s 32 2026-04-19 16:11:47.437125: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+38.3s 33 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+38.3s 34 E0000 00:00:1776615107.830409      23 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+38.3s 35 E0000 00:00:1776615107.945620      23 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+38.3s 36 W0000 00:00:1776615108.943346      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 37 W0000 00:00:1776615108.943390      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 38 W0000 00:00:1776615108.943393      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+38.3s 39 W0000 00:00:1776615108.943395      23 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+72.9s 40 ✅ Imports done
+72.9s 41 Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+72.9s 42 Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+72.9s 43 Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+72.9s 44 See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+72.9s 45 
+72.9s 46 Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+72.9s 47 Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+72.9s 48 Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+72.9s 49 See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+72.9s 50 Reward sanity check (v6 environment):
+72.9s 51 Action          Reward    T_cold     PUE  Cooling kW
+72.9s 52 --------------------------------------------------
+72.9s 53 max_cool        -0.076     25.64°C   1.036        3.16kW
+72.9s 54 midpoint        -0.258     23.10°C   1.122       10.75kW
+72.9s 55 min_cool        -0.634     23.88°C   1.301       26.43kW
+72.9s 56 
+72.9s 57 ✅ DataCenterEnv v6 ready
+72.9s 58 ✅ DataCenterEnvPPO (v5 physics) ready
+72.9s 59 SP range: [16, 26]°C | TMASS: fixed 0.85 | Reward: v5 structure
+73.1s 60 Evaluating PID baseline ...
+73.9s 61 
+73.9s 62 📊 PID Baseline:
+73.9s 63 reward         : -184.6630 ± 0.3512
+73.9s 64 pue            :   1.1688 ± 0.0003
+73.9s 65 violations     :   0.0000 ± 0.0000
+73.9s 66 cooling_kw     :  13.1128 ± 0.0260
+73.9s 67 cold_temp      :  24.6365 ± 0.0009
+73.9s 68 ✅ Callback ready
+74.1s 69 =================================================================
+74.1s 70 PPO | Paper 2 (Dupuis et al.) | On-policy | DataCenterEnvPPO (v5)
+74.1s 71 =================================================================
+74.1s 72 Uses DataCenterEnvPPO: SP [16,26], fixed TMASS=0.85, v5 physics
+74.1s 73 Hyperparams: v5 values (ent_coef=0.005, no vf_coef override)
+91.7s 74 [    2,500] R:  -561.84 | PUE:1.1519 | Viol:  45.6 | Cool:11.32kW | T_cold:26.00°C
+100.4s 75 [    5,000] R:  -564.79 | PUE:1.1528 | Viol:   3.6 | Cool:11.38kW | T_cold:25.89°C
+109.3s 76 [    7,500] R:  -646.20 | PUE:1.1749 | Viol:   0.0 | Cool:13.02kW | T_cold:25.63°C
+118.1s 77 [   10,000] R:  -707.69 | PUE:1.1916 | Viol:   0.0 | Cool:14.26kW | T_cold:24.77°C
+127.2s 78 [   12,500] R:  -812.79 | PUE:1.2203 | Viol:   0.0 | Cool:16.37kW | T_cold:23.73°C
+136.0s 79 [   15,000] R:  -661.70 | PUE:1.1788 | Viol:   0.0 | Cool:13.34kW | T_cold:22.96°C
+144.8s 80 [   17,500] R:  -577.81 | PUE:1.1560 | Viol:   0.0 | Cool:11.65kW | T_cold:23.82°C
+153.4s 81 [   20,000] R:  -701.74 | PUE:1.1896 | Viol:   0.0 | Cool:14.14kW | T_cold:22.68°C
+162.7s 82 [   22,500] R:  -848.82 | PUE:1.2295 | Viol:   0.0 | Cool:17.11kW | T_cold:20.86°C
+171.8s 83 [   25,000] R:  -800.73 | PUE:1.2164 | Viol:   0.0 | Cool:16.14kW | T_cold:20.46°C
+181.0s 84 [   27,500] R: -1285.25 | PUE:1.3489 | Viol:   0.0 | Cool:25.88kW | T_cold:19.88°C
+189.7s 85 [   30,000] R: -1326.98 | PUE:1.3607 | Viol:   0.0 | Cool:26.72kW | T_cold:20.16°C
+198.4s 86 [   32,500] R: -1327.02 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.22°C
+207.5s 87 [   35,000] R: -1327.04 | PUE:1.3607 | Viol:   0.0 | Cool:26.72kW | T_cold:19.18°C
+216.7s 88 [   37,500] R: -1327.04 | PUE:1.3608 | Viol:   0.0 | Cool:26.72kW | T_cold:19.18°C
+225.8s 89 [   40,000] R: -1327.03 | PUE:1.3608 | Viol:   0.0 | Cool:26.72kW | T_cold:19.18°C
+234.5s 90 [   42,500] R: -1327.03 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.18°C
+243.3s 91 [   45,000] R: -1327.00 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.18°C
+252.5s 92 [   47,500] R: -1249.89 | PUE:1.3392 | Viol:   0.0 | Cool:25.17kW | T_cold:19.32°C
+261.2s 93 [   50,000] R: -1252.26 | PUE:1.3401 | Viol:   0.0 | Cool:25.21kW | T_cold:19.27°C
+270.1s 94 [   52,500] R: -1326.95 | PUE:1.3609 | Viol:   0.0 | Cool:26.71kW | T_cold:19.32°C
+278.8s 95 [   55,000] R: -1327.01 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.18°C
+288.0s 96 [   57,500] R: -1244.21 | PUE:1.3383 | Viol:   0.0 | Cool:25.05kW | T_cold:19.28°C
+296.7s 97 [   60,000] R:  -954.28 | PUE:1.2585 | Viol:   0.0 | Cool:19.22kW | T_cold:19.72°C
+305.4s 98 [   62,500] R:  -788.94 | PUE:1.2136 | Viol:   0.0 | Cool:15.90kW | T_cold:20.11°C
+314.0s 99 [   65,000] R:  -817.20 | PUE:1.2215 | Viol:   0.0 | Cool:16.46kW | T_cold:20.03°C
+322.6s 100 [   67,500] R:  -842.88 | PUE:1.2287 | Viol:   0.0 | Cool:16.97kW | T_cold:20.09°C
+331.7s 101 [   70,000] R:  -890.16 | PUE:1.2416 | Viol:   0.0 | Cool:17.93kW | T_cold:19.89°C
+340.5s 102 [   72,500] R:  -802.52 | PUE:1.2174 | Viol:   0.0 | Cool:16.17kW | T_cold:20.34°C
+349.3s 103 [   75,000] R:  -800.37 | PUE:1.2171 | Viol:   0.0 | Cool:16.12kW | T_cold:20.09°C
+358.2s 104 [   77,500] R:  -936.49 | PUE:1.2541 | Viol:   0.0 | Cool:18.86kW | T_cold:19.79°C
+367.3s 105 [   80,000] R: -1072.61 | PUE:1.2906 | Viol:   0.0 | Cool:21.61kW | T_cold:19.55°C
+376.0s 106 [   82,500] R: -1258.40 | PUE:1.3417 | Viol:   0.0 | Cool:25.34kW | T_cold:19.58°C
+384.8s 107 [   85,000] R: -1316.23 | PUE:1.3577 | Viol:   0.0 | Cool:26.50kW | T_cold:19.46°C
+393.6s 108 [   87,500] R: -1324.00 | PUE:1.3599 | Viol:   0.0 | Cool:26.65kW | T_cold:19.90°C
+402.3s 109 [   90,000] R: -1326.94 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:20.01°C
+411.3s 110 [   92,500] R: -1327.01 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.25°C
+419.9s 111 [   95,000] R: -1326.98 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.27°C
+428.8s 112 [   97,500] R: -1326.95 | PUE:1.3609 | Viol:   0.0 | Cool:26.71kW | T_cold:19.60°C
+437.6s 113 [  100,000] R: -1326.98 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.91°C
+446.8s 114 [  102,500] R: -1326.98 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:19.38°C
+455.6s 115 [  105,000] R: -1326.93 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:20.07°C
+464.4s 116 [  107,500] R: -1326.84 | PUE:1.3607 | Viol:   0.0 | Cool:26.71kW | T_cold:21.63°C
+473.2s 117 [  110,000] R: -1326.64 | PUE:1.3608 | Viol:   0.0 | Cool:26.71kW | T_cold:22.82°C
+482.0s 118 [  112,500] R: -1326.53 | PUE:1.3607 | Viol:   0.0 | Cool:26.70kW | T_cold:24.40°C
+490.9s 119 [  115,000] R: -1326.73 | PUE:1.3607 | Viol:   0.0 | Cool:26.71kW | T_cold:22.75°C
+500.1s 120 [  117,500] R: -1326.09 | PUE:1.3605 | Viol:   0.0 | Cool:26.70kW | T_cold:22.88°C
+508.8s 121 [  120,000] R: -1326.63 | PUE:1.3607 | Viol:   0.0 | Cool:26.71kW | T_cold:23.50°C
+517.5s 122 [  122,500] R: -1315.07 | PUE:1.3574 | Viol:   0.0 | Cool:26.48kW | T_cold:24.31°C
+526.7s 123 [  125,000] R: -1018.06 | PUE:1.2770 | Viol:   0.0 | Cool:20.49kW | T_cold:24.14°C
+535.6s 124 [  127,500] R: -1047.35 | PUE:1.2849 | Viol:   0.0 | Cool:21.08kW | T_cold:23.96°C
+544.4s 125 [  130,000] R: -1091.80 | PUE:1.2969 | Viol:   0.0 | Cool:21.98kW | T_cold:24.76°C
+553.1s 126 [  132,500] R:  -996.35 | PUE:1.2710 | Viol:   0.0 | Cool:20.06kW | T_cold:23.21°C
+562.0s 127 [  135,000] R: -1083.84 | PUE:1.2945 | Viol:   0.0 | Cool:21.82kW | T_cold:21.47°C
+571.2s 128 [  137,500] R:  -944.42 | PUE:1.2565 | Viol:   0.0 | Cool:19.02kW | T_cold:21.40°C
+579.9s 129 [  140,000] R:  -942.05 | PUE:1.2557 | Viol:   0.0 | Cool:18.97kW | T_cold:22.88°C
+588.6s 130 [  142,500] R:  -881.64 | PUE:1.2387 | Viol:   0.0 | Cool:17.76kW | T_cold:22.50°C
+597.3s 131 [  145,000] R:  -771.27 | PUE:1.2089 | Viol:   0.0 | Cool:15.54kW | T_cold:22.60°C
+606.4s 132 [  147,500] R:  -846.54 | PUE:1.2294 | Viol:   0.0 | Cool:17.05kW | T_cold:23.07°C
+615.1s 133 [  150,000] R:  -910.66 | PUE:1.2463 | Viol:   0.0 | Cool:18.35kW | T_cold:21.33°C
+623.8s 134 [  152,500] R:  -858.36 | PUE:1.2323 | Viol:   0.0 | Cool:17.30kW | T_cold:20.01°C
+632.6s 135 [  155,000] R:  -725.61 | PUE:1.1961 | Viol:   0.0 | Cool:14.62kW | T_cold:20.32°C
+641.3s 136 [  157,500] R:  -718.58 | PUE:1.1943 | Viol:   0.0 | Cool:14.48kW | T_cold:20.35°C
+650.4s 137 [  160,000] R:  -799.17 | PUE:1.2158 | Viol:   0.0 | Cool:16.11kW | T_cold:20.18°C
+659.2s 138 [  162,500] R:  -859.97 | PUE:1.2328 | Viol:   0.0 | Cool:17.33kW | T_cold:20.16°C
+667.9s 139 [  165,000] R:  -798.15 | PUE:1.2157 | Viol:   0.0 | Cool:16.09kW | T_cold:20.36°C
+676.6s 140 [  167,500] R:  -802.00 | PUE:1.2170 | Viol:   0.0 | Cool:16.16kW | T_cold:20.29°C
+686.1s 141 [  170,000] R:  -675.49 | PUE:1.1827 | Viol:   0.0 | Cool:13.61kW | T_cold:20.57°C
+695.2s 142 [  172,500] R:  -723.60 | PUE:1.1958 | Viol:   0.0 | Cool:14.58kW | T_cold:21.01°C
+704.1s 143 [  175,000] R:  -752.65 | PUE:1.2038 | Viol:   0.0 | Cool:15.16kW | T_cold:21.56°C
+712.9s 144 [  177,500] R:  -754.02 | PUE:1.2040 | Viol:   0.0 | Cool:15.19kW | T_cold:22.20°C
+722.2s 145 [  180,000] R:  -774.67 | PUE:1.2098 | Viol:   0.0 | Cool:15.61kW | T_cold:21.90°C
+731.5s 146 [  182,500] R:  -772.77 | PUE:1.2094 | Viol:   0.0 | Cool:15.57kW | T_cold:21.92°C
+740.3s 147 [  185,000] R:  -742.36 | PUE:1.2011 | Viol:   0.0 | Cool:14.96kW | T_cold:22.15°C
+749.2s 148 [  187,500] R:  -665.19 | PUE:1.1800 | Viol:   0.0 | Cool:13.40kW | T_cold:22.58°C
+758.0s 149 [  190,000] R:  -672.23 | PUE:1.1820 | Viol:   0.0 | Cool:13.54kW | T_cold:23.42°C
+767.0s 150 [  192,500] R:  -688.47 | PUE:1.1866 | Viol:   0.0 | Cool:13.87kW | T_cold:22.50°C
+776.3s 151 [  195,000] R:  -702.24 | PUE:1.1903 | Viol:   0.0 | Cool:14.15kW | T_cold:22.82°C
+785.1s 152 [  197,500] R:  -750.91 | PUE:1.2034 | Viol:   0.0 | Cool:15.13kW | T_cold:23.15°C
+793.9s 153 [  200,000] R:  -782.71 | PUE:1.2123 | Viol:   0.0 | Cool:15.76kW | T_cold:22.69°C
+803.0s 154 [  202,500] R:  -701.90 | PUE:1.1901 | Viol:   0.0 | Cool:14.14kW | T_cold:23.02°C
+812.1s 155 [  205,000] R:  -664.60 | PUE:1.1800 | Viol:   0.0 | Cool:13.39kW | T_cold:23.05°C
+820.9s 156 [  207,500] R:  -669.62 | PUE:1.1815 | Viol:   0.0 | Cool:13.49kW | T_cold:22.15°C
+829.8s 157 [  210,000] R:  -745.15 | PUE:1.2022 | Viol:   0.0 | Cool:15.01kW | T_cold:22.63°C
+838.6s 158 [  212,500] R:  -703.15 | PUE:1.1906 | Viol:   0.0 | Cool:14.16kW | T_cold:23.69°C
+847.3s 159 [  215,000] R:  -672.20 | PUE:1.1820 | Viol:   0.0 | Cool:13.54kW | T_cold:24.06°C
+856.4s 160 [  217,500] R:  -683.51 | PUE:1.1851 | Viol:   0.0 | Cool:13.77kW | T_cold:25.42°C
+865.4s 161 [  220,000] R:  -722.29 | PUE:1.1957 | Viol:   0.0 | Cool:14.55kW | T_cold:25.26°C
+874.2s 162 [  222,500] R:  -676.16 | PUE:1.1831 | Viol:   0.0 | Cool:13.62kW | T_cold:24.87°C
+883.1s 163 [  225,000] R:  -645.34 | PUE:1.1747 | Viol:   0.0 | Cool:13.00kW | T_cold:25.21°C
+892.2s 164 [  227,500] R:  -635.32 | PUE:1.1717 | Viol:   0.0 | Cool:12.80kW | T_cold:24.54°C
+900.9s 165 [  230,000] R:  -665.55 | PUE:1.1799 | Viol:   0.0 | Cool:13.41kW | T_cold:24.98°C
+909.6s 166 [  232,500] R:  -670.56 | PUE:1.1815 | Viol:   0.0 | Cool:13.51kW | T_cold:24.59°C
+918.2s 167 [  235,000] R:  -699.43 | PUE:1.1893 | Viol:   0.0 | Cool:14.09kW | T_cold:24.26°C
+926.9s 168 [  237,500] R:  -659.55 | PUE:1.1783 | Viol:   0.0 | Cool:13.29kW | T_cold:22.98°C
+936.1s 169 [  240,000] R:  -656.88 | PUE:1.1775 | Viol:   0.0 | Cool:13.24kW | T_cold:22.84°C
+944.9s 170 [  242,500] R:  -660.10 | PUE:1.1787 | Viol:   0.0 | Cool:13.30kW | T_cold:23.41°C
+953.8s 171 [  245,000] R:  -627.90 | PUE:1.1700 | Viol:   0.0 | Cool:12.65kW | T_cold:24.96°C
+962.6s 172 [  247,500] R:  -721.87 | PUE:1.1720 | Viol: 527.6 | Cool:12.79kW | T_cold:26.53°C
+971.8s 173 [  250,000] R:  -575.67 | PUE:1.1559 | Viol:  19.8 | Cool:11.60kW | T_cold:25.39°C
+980.3s 174 [  252,500] R:  -614.28 | PUE:1.1666 | Viol:   0.0 | Cool:12.37kW | T_cold:25.06°C
+989.2s 175 [  255,000] R:  -656.32 | PUE:1.1782 | Viol:   0.0 | Cool:13.22kW | T_cold:25.07°C
+998.0s 176 [  257,500] R:  -642.00 | PUE:1.1743 | Viol:   0.0 | Cool:12.93kW | T_cold:25.78°C
+1006.6s 177 [  260,000] R:  -633.60 | PUE:1.1720 | Viol:   0.0 | Cool:12.76kW | T_cold:25.30°C
+1015.6s 178 [  262,500] R:  -521.73 | PUE:1.1410 | Viol:   0.0 | Cool:10.52kW | T_cold:24.03°C
+1024.2s 179 [  265,000] R:  -526.16 | PUE:1.1424 | Viol:   0.0 | Cool:10.60kW | T_cold:23.27°C
+1032.7s 180 [  267,500] R:  -541.06 | PUE:1.1462 | Viol:   0.0 | Cool:10.90kW | T_cold:24.05°C
+1041.6s 181 [  270,000] R:  -560.85 | PUE:1.1517 | Viol:   0.0 | Cool:11.30kW | T_cold:23.24°C
+1050.7s 182 [  272,500] R:  -607.18 | PUE:1.1643 | Viol:   0.0 | Cool:12.24kW | T_cold:22.94°C
+1059.3s 183 [  275,000] R:  -576.88 | PUE:1.1559 | Viol:   0.0 | Cool:11.63kW | T_cold:23.68°C
+1068.1s 184 [  277,500] R:  -571.20 | PUE:1.1543 | Viol:   0.0 | Cool:11.51kW | T_cold:24.31°C
+1076.8s 185 [  280,000] R:  -577.83 | PUE:1.1563 | Viol:   0.0 | Cool:11.64kW | T_cold:23.77°C
+1086.0s 186 [  282,500] R:  -622.28 | PUE:1.1685 | Viol:   0.0 | Cool:12.54kW | T_cold:23.13°C
+1095.3s 187 [  285,000] R:  -636.50 | PUE:1.1721 | Viol:   0.0 | Cool:12.83kW | T_cold:23.77°C
+1104.0s 188 [  287,500] R:  -653.13 | PUE:1.1766 | Viol:   0.0 | Cool:13.16kW | T_cold:23.45°C
+1112.7s 189 [  290,000] R:  -617.18 | PUE:1.1669 | Viol:   0.0 | Cool:12.44kW | T_cold:22.03°C
+1121.4s 190 [  292,500] R:  -602.53 | PUE:1.1631 | Viol:   0.0 | Cool:12.14kW | T_cold:22.13°C
+1130.6s 191 [  295,000] R:  -562.74 | PUE:1.1524 | Viol:   0.0 | Cool:11.34kW | T_cold:21.99°C
+1139.4s 192 [  297,500] R:  -575.21 | PUE:1.1554 | Viol:   0.0 | Cool:11.59kW | T_cold:22.71°C
+1148.1s 193 [  300,000] R:  -539.49 | PUE:1.1457 | Viol:   0.0 | Cool:10.87kW | T_cold:22.94°C
+1156.7s 194 [  302,500] R:  -536.55 | PUE:1.1449 | Viol:   0.0 | Cool:10.82kW | T_cold:23.05°C
+1165.8s 195 [  305,000] R:  -511.21 | PUE:1.1382 | Viol:   0.0 | Cool:10.30kW | T_cold:22.70°C
+1175.5s 196 [  307,500] R:  -556.54 | PUE:1.1506 | Viol:   0.0 | Cool:11.21kW | T_cold:21.65°C
+1184.4s 197 [  310,000] R:  -541.94 | PUE:1.1466 | Viol:   0.0 | Cool:10.92kW | T_cold:21.94°C
+1193.3s 198 [  312,500] R:  -527.51 | PUE:1.1427 | Viol:   0.0 | Cool:10.63kW | T_cold:21.74°C
+1202.0s 199 [  315,000] R:  -521.39 | PUE:1.1408 | Viol:   0.0 | Cool:10.51kW | T_cold:22.50°C
+1211.1s 200 [  317,500] R:  -557.69 | PUE:1.1508 | Viol:   0.0 | Cool:11.24kW | T_cold:23.24°C
+1220.3s 201 [  320,000] R:  -552.91 | PUE:1.1496 | Viol:   0.0 | Cool:11.14kW | T_cold:24.16°C
+1229.2s 202 [  322,500] R:  -564.93 | PUE:1.1529 | Viol:   0.0 | Cool:11.38kW | T_cold:23.88°C
+1237.9s 203 [  325,000] R:  -613.35 | PUE:1.1661 | Viol:   0.0 | Cool:12.36kW | T_cold:24.43°C
+1246.6s 204 [  327,500] R:  -621.28 | PUE:1.1683 | Viol:   0.0 | Cool:12.52kW | T_cold:23.98°C
+1256.0s 205 [  330,000] R:  -588.96 | PUE:1.1594 | Viol:   0.0 | Cool:11.87kW | T_cold:24.01°C
+1264.9s 206 [  332,500] R:  -566.22 | PUE:1.1534 | Viol:   0.0 | Cool:11.41kW | T_cold:23.43°C
+1273.7s 207 [  335,000] R:  -576.09 | PUE:1.1559 | Viol:   0.0 | Cool:11.61kW | T_cold:24.96°C
+1282.3s 208 [  337,500] R:  -595.96 | PUE:1.1615 | Viol:   0.0 | Cool:12.01kW | T_cold:24.41°C
+1291.3s 209 [  340,000] R:  -579.13 | PUE:1.1568 | Viol:   0.0 | Cool:11.67kW | T_cold:24.47°C
+1300.0s 210 [  342,500] R:  -566.93 | PUE:1.1534 | Viol:   0.0 | Cool:11.42kW | T_cold:25.05°C
+1308.7s 211 [  345,000] R:  -548.82 | PUE:1.1486 | Viol:   0.0 | Cool:11.06kW | T_cold:25.02°C
+1317.7s 212 [  347,500] R:  -591.57 | PUE:1.1601 | Viol:   0.0 | Cool:11.92kW | T_cold:24.31°C
+1326.5s 213 [  350,000] R:  -602.04 | PUE:1.1630 | Viol:   0.0 | Cool:12.13kW | T_cold:24.51°C
+1335.7s 214 [  352,500] R:  -560.79 | PUE:1.1518 | Viol:   0.0 | Cool:11.30kW | T_cold:24.79°C
+1344.4s 215 [  355,000] R:  -802.05 | PUE:1.1513 | Viol: 455.2 | Cool:11.26kW | T_cold:26.36°C
+1353.4s 216 [  357,500] R:  -788.86 | PUE:1.1466 | Viol: 485.0 | Cool:10.92kW | T_cold:26.50°C
+1362.3s 217 [  360,000] R:  -561.34 | PUE:1.1518 | Viol:  83.4 | Cool:11.29kW | T_cold:25.90°C
+1371.4s 218 [  362,500] R:  -596.72 | PUE:1.1497 | Viol: 142.2 | Cool:11.14kW | T_cold:25.79°C
+1380.1s 219 [  365,000] R: -2284.47 | PUE:1.1536 | Viol:1362.4 | Cool:11.42kW | T_cold:27.22°C
+1389.0s 220 [  367,500] R:  -573.27 | PUE:1.1474 | Viol: 211.0 | Cool:10.96kW | T_cold:26.02°C
+1397.8s 221 [  370,000] R:  -533.16 | PUE:1.1442 | Viol:   0.0 | Cool:10.74kW | T_cold:25.19°C
+1406.5s 222 [  372,500] R:  -498.55 | PUE:1.1348 | Viol:   0.0 | Cool:10.05kW | T_cold:23.30°C
+1415.6s 223 [  375,000] R:  -526.84 | PUE:1.1425 | Viol:   0.0 | Cool:10.62kW | T_cold:23.14°C
+1424.8s 224 [  377,500] R:  -537.50 | PUE:1.1456 | Viol:   0.0 | Cool:10.83kW | T_cold:23.66°C
+1433.6s 225 [  380,000] R:  -504.61 | PUE:1.1365 | Viol:   0.0 | Cool:10.17kW | T_cold:24.30°C
+1442.2s 226 [  382,500] R:  -492.37 | PUE:1.1331 | Viol:   0.0 | Cool:9.92kW | T_cold:23.05°C
+1451.5s 227 [  385,000] R:  -494.07 | PUE:1.1335 | Viol:   0.0 | Cool:9.96kW | T_cold:22.59°C
+1460.7s 228 [  387,500] R:  -492.23 | PUE:1.1332 | Viol:   0.0 | Cool:9.92kW | T_cold:22.24°C
+1469.4s 229 [  390,000] R:  -503.01 | PUE:1.1362 | Viol:   0.0 | Cool:10.13kW | T_cold:22.62°C
+1478.2s 230 [  392,500] R:  -499.82 | PUE:1.1354 | Viol:   0.0 | Cool:10.07kW | T_cold:22.75°C
+1487.2s 231 [  395,000] R:  -506.31 | PUE:1.1373 | Viol:   0.0 | Cool:10.20kW | T_cold:22.87°C
+1496.5s 232 [  397,500] R:  -472.11 | PUE:1.1276 | Viol:   0.0 | Cool:9.51kW | T_cold:22.10°C
+1505.3s 233 [  400,000] R:  -478.07 | PUE:1.1294 | Viol:   0.0 | Cool:9.63kW | T_cold:22.02°C
+1514.1s 234 [  402,500] R:  -449.25 | PUE:1.1216 | Viol:   0.0 | Cool:9.05kW | T_cold:22.49°C
+1522.9s 235 [  405,000] R:  -460.16 | PUE:1.1245 | Viol:   0.0 | Cool:9.27kW | T_cold:22.30°C
+1531.7s 236 [  407,500] R:  -467.27 | PUE:1.1265 | Viol:   0.0 | Cool:9.41kW | T_cold:22.19°C
+1541.2s 237 [  410,000] R:  -467.26 | PUE:1.1265 | Viol:   0.0 | Cool:9.41kW | T_cold:22.18°C
+1550.1s 238 [  412,500] R:  -464.51 | PUE:1.1258 | Viol:   0.0 | Cool:9.36kW | T_cold:22.43°C
+1559.0s 239 [  415,000] R:  -449.82 | PUE:1.1217 | Viol:   0.0 | Cool:9.06kW | T_cold:23.16°C
+1567.8s 240 [  417,500] R:  -471.56 | PUE:1.1276 | Viol:   0.0 | Cool:9.50kW | T_cold:22.69°C
+1577.2s 241 [  420,000] R:  -477.67 | PUE:1.1292 | Viol:   0.0 | Cool:9.63kW | T_cold:22.59°C
+1586.5s 242 [  422,500] R:  -481.48 | PUE:1.1302 | Viol:   0.0 | Cool:9.70kW | T_cold:22.16°C
+1595.3s 243 [  425,000] R:  -477.00 | PUE:1.1290 | Viol:   0.0 | Cool:9.61kW | T_cold:22.74°C
+1604.2s 244 [  427,500] R:  -478.76 | PUE:1.1295 | Viol:   0.0 | Cool:9.65kW | T_cold:23.43°C
+1613.0s 245 [  430,000] R:  -453.98 | PUE:1.1227 | Viol:   0.0 | Cool:9.15kW | T_cold:23.00°C
+1622.4s 246 [  432,500] R:  -444.20 | PUE:1.1201 | Viol:   0.0 | Cool:8.95kW | T_cold:22.95°C
+1631.2s 247 [  435,000] R:  -429.86 | PUE:1.1162 | Viol:   0.0 | Cool:8.66kW | T_cold:22.86°C
+1639.9s 248 [  437,500] R:  -422.63 | PUE:1.1143 | Viol:   0.0 | Cool:8.52kW | T_cold:23.19°C
+1648.7s 249 [  440,000] R:  -422.52 | PUE:1.1143 | Viol:   0.0 | Cool:8.51kW | T_cold:23.04°C
+1657.8s 250 [  442,500] R:  -435.01 | PUE:1.1177 | Viol:   0.0 | Cool:8.77kW | T_cold:22.81°C
+1666.6s 251 [  445,000] R:  -432.02 | PUE:1.1168 | Viol:   0.0 | Cool:8.71kW | T_cold:22.85°C
+1675.4s 252 [  447,500] R:  -433.94 | PUE:1.1174 | Viol:   0.0 | Cool:8.74kW | T_cold:23.08°C
+1684.1s 253 [  450,000] R:  -412.82 | PUE:1.1115 | Viol:   0.0 | Cool:8.32kW | T_cold:23.74°C
+1693.1s 254 [  452,500] R:  -404.24 | PUE:1.1092 | Viol:   0.0 | Cool:8.15kW | T_cold:23.67°C
+1702.1s 255 [  455,000] R:  -394.15 | PUE:1.1064 | Viol:   0.0 | Cool:7.95kW | T_cold:23.93°C
+1710.9s 256 [  457,500] R:  -393.63 | PUE:1.1063 | Viol:   0.0 | Cool:7.94kW | T_cold:23.95°C
+1719.7s 257 [  460,000] R:  -393.30 | PUE:1.1061 | Viol:   0.0 | Cool:7.93kW | T_cold:23.95°C
+1728.5s 258 [  462,500] R:  -390.95 | PUE:1.1055 | Viol:   0.0 | Cool:7.88kW | T_cold:24.07°C
+1737.8s 259 [  465,000] R:  -427.65 | PUE:1.1158 | Viol:   0.0 | Cool:8.62kW | T_cold:22.98°C
+1746.7s 260 [  467,500] R:  -426.96 | PUE:1.1156 | Viol:   0.0 | Cool:8.60kW | T_cold:22.98°C
+1755.5s 261 [  470,000] R:  -407.25 | PUE:1.1100 | Viol:   0.0 | Cool:8.21kW | T_cold:23.47°C
+1764.5s 262 [  472,500] R:  -408.43 | PUE:1.1104 | Viol:   0.0 | Cool:8.23kW | T_cold:23.43°C
+1773.3s 263 [  475,000] R:  -407.59 | PUE:1.1101 | Viol:   0.0 | Cool:8.22kW | T_cold:23.44°C
+1782.6s 264 [  477,500] R:  -397.49 | PUE:1.1072 | Viol:   0.0 | Cool:8.02kW | T_cold:23.75°C
+1791.3s 265 [  480,000] R:  -391.90 | PUE:1.1056 | Viol:   0.0 | Cool:7.90kW | T_cold:23.95°C
+1800.2s 266 [  482,500] R:  -403.09 | PUE:1.1087 | Viol:   0.0 | Cool:8.13kW | T_cold:23.53°C
+1809.1s 267 [  485,000] R:  -382.27 | PUE:1.1029 | Viol:   0.0 | Cool:7.71kW | T_cold:24.37°C
+1818.4s 268 [  487,500] R:  -395.94 | PUE:1.1066 | Viol:   0.0 | Cool:7.99kW | T_cold:23.78°C
+1827.2s 269 [  490,000] R:  -391.31 | PUE:1.1054 | Viol:   0.0 | Cool:7.89kW | T_cold:23.97°C
+1835.8s 270 [  492,500] R:  -405.86 | PUE:1.1093 | Viol:   0.0 | Cool:8.19kW | T_cold:23.44°C
+1844.6s 271 [  495,000] R:  -396.70 | PUE:1.1068 | Viol:   0.0 | Cool:8.00kW | T_cold:23.75°C
+1853.5s 272 [  497,500] R:  -415.17 | PUE:1.1120 | Viol:   0.0 | Cool:8.37kW | T_cold:23.18°C
+1862.6s 273 [  500,000] R:  -396.14 | PUE:1.1068 | Viol:   0.0 | Cool:7.99kW | T_cold:23.77°C
+1871.3s 274 [  502,500] R:  -392.02 | PUE:1.1056 | Viol:   0.0 | Cool:7.91kW | T_cold:23.94°C
+1880.2s 275 [  505,000] R:  -388.00 | PUE:1.1045 | Viol:   0.0 | Cool:7.83kW | T_cold:24.11°C
+1889.1s 276 [  507,500] R:  -411.28 | PUE:1.1110 | Viol:   0.0 | Cool:8.29kW | T_cold:23.31°C
+1898.2s 277 [  510,000] R:  -395.09 | PUE:1.1066 | Viol:   0.0 | Cool:7.97kW | T_cold:23.86°C
+1907.0s 278 [  512,500] R:  -408.37 | PUE:1.1103 | Viol:   0.0 | Cool:8.23kW | T_cold:23.43°C
+1915.7s 279 [  515,000] R:  -415.47 | PUE:1.1121 | Viol:   0.0 | Cool:8.38kW | T_cold:23.18°C
+1924.4s 280 [  517,500] R:  -415.13 | PUE:1.1120 | Viol:   0.0 | Cool:8.37kW | T_cold:23.18°C
+1933.1s 281 [  520,000] R:  -418.62 | PUE:1.1130 | Viol:   0.0 | Cool:8.44kW | T_cold:23.10°C
+1942.2s 282 [  522,500] R:  -413.73 | PUE:1.1116 | Viol:   0.0 | Cool:8.34kW | T_cold:23.22°C
+1950.9s 283 [  525,000] R:  -410.20 | PUE:1.1107 | Viol:   0.0 | Cool:8.27kW | T_cold:23.35°C
+1959.7s 284 [  527,500] R:  -416.09 | PUE:1.1124 | Viol:   0.0 | Cool:8.39kW | T_cold:23.18°C
+1968.4s 285 [  530,000] R:  -431.97 | PUE:1.1167 | Viol:   0.0 | Cool:8.71kW | T_cold:22.79°C
+1977.5s 286 [  532,500] R:  -417.28 | PUE:1.1127 | Viol:   0.0 | Cool:8.41kW | T_cold:23.15°C
+1986.2s 287 [  535,000] R:  -412.85 | PUE:1.1114 | Viol:   0.0 | Cool:8.32kW | T_cold:23.25°C
+1995.0s 288 [  537,500] R:  -406.04 | PUE:1.1095 | Viol:   0.0 | Cool:8.19kW | T_cold:23.46°C
+2003.7s 289 [  540,000] R:  -405.91 | PUE:1.1095 | Viol:   0.0 | Cool:8.18kW | T_cold:23.45°C
+2012.5s 290 [  542,500] R:  -392.78 | PUE:1.1058 | Viol:   0.0 | Cool:7.92kW | T_cold:23.91°C
+2021.6s 291 [  545,000] R:  -408.61 | PUE:1.1101 | Viol:   0.0 | Cool:8.24kW | T_cold:23.35°C
+2030.3s 292 [  547,500] R:  -413.77 | PUE:1.1116 | Viol:   0.0 | Cool:8.34kW | T_cold:23.21°C
+2039.2s 293 [  550,000] R:  -411.86 | PUE:1.1110 | Viol:   0.0 | Cool:8.31kW | T_cold:23.26°C
+2047.8s 294 [  552,500] R:  -419.62 | PUE:1.1131 | Viol:   0.0 | Cool:8.46kW | T_cold:23.05°C
+2056.8s 295 [  555,000] R:  -411.37 | PUE:1.1109 | Viol:   0.0 | Cool:8.30kW | T_cold:23.27°C
+2065.8s 296 [  557,500] R:  -407.15 | PUE:1.1097 | Viol:   0.0 | Cool:8.21kW | T_cold:23.39°C
+2074.4s 297 [  560,000] R:  -406.31 | PUE:1.1094 | Viol:   0.0 | Cool:8.19kW | T_cold:23.41°C
+2083.2s 298 [  562,500] R:  -394.42 | PUE:1.1062 | Viol:   0.0 | Cool:7.96kW | T_cold:23.82°C
+2092.0s 299 [  565,000] R:  -390.33 | PUE:1.1051 | Viol:   0.0 | Cool:7.87kW | T_cold:23.99°C
+2101.2s 300 [  567,500] R:  -380.97 | PUE:1.1026 | Viol:   0.0 | Cool:7.68kW | T_cold:24.44°C
+2109.8s 301 [  570,000] R:  -378.93 | PUE:1.1020 | Viol:   0.0 | Cool:7.64kW | T_cold:24.53°C
+2118.6s 302 [  572,500] R:  -379.65 | PUE:1.1022 | Viol:   0.0 | Cool:7.66kW | T_cold:24.50°C
+2127.3s 303 [  575,000] R:  -384.99 | PUE:1.1037 | Viol:   0.0 | Cool:7.76kW | T_cold:24.23°C
+2136.1s 304 [  577,500] R:  -389.08 | PUE:1.1048 | Viol:   0.0 | Cool:7.85kW | T_cold:24.05°C
+2145.3s 305 [  580,000] R:  -380.96 | PUE:1.1026 | Viol:   0.0 | Cool:7.68kW | T_cold:24.42°C
+2154.2s 306 [  582,500] R:  -378.48 | PUE:1.1019 | Viol:   0.0 | Cool:7.63kW | T_cold:24.55°C
+2163.4s 307 [  585,000] R:  -381.81 | PUE:1.1028 | Viol:   0.0 | Cool:7.70kW | T_cold:24.39°C
+2172.2s 308 [  587,500] R:  -380.26 | PUE:1.1024 | Viol:   0.0 | Cool:7.67kW | T_cold:24.46°C
+2181.6s 309 [  590,000] R:  -378.40 | PUE:1.1019 | Viol:   0.0 | Cool:7.63kW | T_cold:24.56°C
+2190.3s 310 [  592,500] R:  -383.04 | PUE:1.1032 | Viol:   0.0 | Cool:7.73kW | T_cold:24.33°C
+2199.0s 311 [  595,000] R:  -383.25 | PUE:1.1032 | Viol:   0.0 | Cool:7.73kW | T_cold:24.32°C
+2207.7s 312 [  597,500] R:  -382.69 | PUE:1.1030 | Viol:   0.0 | Cool:7.72kW | T_cold:24.36°C
+2216.4s 313 [  600,000] R:  -386.77 | PUE:1.1042 | Viol:   0.0 | Cool:7.80kW | T_cold:24.16°C
+2225.5s 314 [  602,500] R:  -377.32 | PUE:1.1016 | Viol:   0.2 | Cool:7.61kW | T_cold:24.63°C
+2234.3s 315 [  605,000] R:  -375.53 | PUE:1.1011 | Viol:   1.0 | Cool:7.57kW | T_cold:24.73°C
+2242.9s 316 [  607,500] R:  -382.92 | PUE:1.0994 | Viol: 114.6 | Cool:7.45kW | T_cold:25.11°C
+2252.1s 317 [  610,000] R:  -602.94 | PUE:1.0980 | Viol: 458.8 | Cool:7.35kW | T_cold:25.50°C
+2261.6s 318 [  612,500] R:  -470.93 | PUE:1.0984 | Viol: 395.2 | Cool:7.38kW | T_cold:25.39°C
+2270.4s 319 [  615,000] R:  -767.36 | PUE:1.0978 | Viol: 512.2 | Cool:7.33kW | T_cold:25.57°C
+2279.1s 320 [  617,500] R:  -682.06 | PUE:1.0980 | Viol: 471.6 | Cool:7.35kW | T_cold:25.50°C
+2287.8s 321 [  620,000] R:  -378.74 | PUE:1.1019 | Viol:   0.0 | Cool:7.64kW | T_cold:24.54°C
+2296.7s 322 [  622,500] R:  -374.63 | PUE:1.1008 | Viol:   0.2 | Cool:7.56kW | T_cold:24.79°C
+2305.7s 323 [  625,000] R:  -399.57 | PUE:1.0991 | Viol: 258.8 | Cool:7.43kW | T_cold:25.21°C
+2314.3s 324 [  627,500] R:  -389.29 | PUE:1.0992 | Viol: 224.6 | Cool:7.44kW | T_cold:25.17°C
+2323.0s 325 [  630,000] R:  -380.22 | PUE:1.1024 | Viol:   0.0 | Cool:7.67kW | T_cold:24.48°C
+2332.1s 326 [  632,500] R:  -469.83 | PUE:1.0995 | Viol: 308.2 | Cool:7.46kW | T_cold:25.14°C
+2341.6s 327 [  635,000] R:  -515.06 | PUE:1.0988 | Viol: 356.6 | Cool:7.41kW | T_cold:25.29°C
+2350.2s 328 [  637,500] R:  -404.56 | PUE:1.0992 | Viol: 262.4 | Cool:7.44kW | T_cold:25.18°C
+2359.1s 329 [  640,000] R:  -373.18 | PUE:1.0998 | Viol:  98.0 | Cool:7.48kW | T_cold:25.04°C
+2367.9s 330 [  642,500] R:  -375.87 | PUE:1.1012 | Viol:   0.0 | Cool:7.58kW | T_cold:24.70°C
+2376.5s 331 [  645,000] R:  -377.78 | PUE:1.1017 | Viol:   0.0 | Cool:7.62kW | T_cold:24.60°C
+2385.7s 332 [  647,500] R:  -448.32 | PUE:1.0987 | Viol: 363.8 | Cool:7.40kW | T_cold:25.31°C
+2394.3s 333 [  650,000] R:  -389.88 | PUE:1.0990 | Viol: 199.8 | Cool:7.42kW | T_cold:25.20°C
+2402.9s 334 [  652,500] R:  -373.81 | PUE:1.1006 | Viol:   0.0 | Cool:7.54kW | T_cold:24.82°C
+2411.5s 335 [  655,000] R:  -376.96 | PUE:1.1015 | Viol:   0.2 | Cool:7.60kW | T_cold:24.66°C
+2420.6s 336 [  657,500] R:  -378.88 | PUE:1.1020 | Viol:   0.2 | Cool:7.64kW | T_cold:24.55°C
+2429.5s 337 [  660,000] R:  -383.17 | PUE:1.1032 | Viol:   0.0 | Cool:7.73kW | T_cold:24.33°C
+2438.2s 338 [  662,500] R:  -375.96 | PUE:1.1013 | Viol:   0.2 | Cool:7.58kW | T_cold:24.71°C
+2447.2s 339 [  665,000] R:  -372.25 | PUE:1.1001 | Viol:  17.4 | Cool:7.50kW | T_cold:24.95°C
+2455.8s 340 [  667,500] R:  -375.39 | PUE:1.1010 | Viol:   0.8 | Cool:7.57kW | T_cold:24.73°C
+2464.9s 341 [  670,000] R:  -376.93 | PUE:1.1015 | Viol:   0.0 | Cool:7.60kW | T_cold:24.66°C
+2474.0s 342 [  672,500] R:  -372.83 | PUE:1.1002 | Viol:  14.4 | Cool:7.51kW | T_cold:24.93°C
+2482.8s 343 [  675,000] R:  -378.14 | PUE:1.1018 | Viol:   0.0 | Cool:7.63kW | T_cold:24.57°C
+2491.6s 344 [  677,500] R:  -386.00 | PUE:1.0999 | Viol:  88.8 | Cool:7.49kW | T_cold:24.99°C
+2500.7s 345 [  680,000] R:  -376.59 | PUE:1.1013 | Viol:   0.0 | Cool:7.60kW | T_cold:24.67°C
+2509.6s 346 [  682,500] R:  -377.39 | PUE:1.1016 | Viol:   0.0 | Cool:7.61kW | T_cold:24.63°C
+2518.5s 347 [  685,000] R:  -378.55 | PUE:1.1019 | Viol:   0.0 | Cool:7.64kW | T_cold:24.56°C
+2527.2s 348 [  687,500] R:  -408.41 | PUE:1.1010 | Viol:  86.4 | Cool:7.57kW | T_cold:24.76°C
+2535.9s 349 [  690,000] R: -1139.37 | PUE:1.0983 | Viol: 449.2 | Cool:7.37kW | T_cold:25.48°C
+2544.9s 350 [  692,500] R:  -410.15 | PUE:1.1001 | Viol: 157.0 | Cool:7.50kW | T_cold:24.97°C
+2553.5s 351 [  695,000] R: -1337.26 | PUE:1.0973 | Viol: 553.8 | Cool:7.30kW | T_cold:25.73°C
+2562.1s 352 [  697,500] R: -6434.76 | PUE:1.0955 | Viol: 843.0 | Cool:7.16kW | T_cold:26.46°C
+2570.8s 353 [  700,000] R: -7900.03 | PUE:1.0951 | Viol: 896.6 | Cool:7.13kW | T_cold:26.63°C
+2579.8s 354 [  702,500] R: -4488.39 | PUE:1.0959 | Viol: 780.2 | Cool:7.19kW | T_cold:26.28°C
+2588.4s 355 [  705,000] R: -7475.02 | PUE:1.0956 | Viol: 867.8 | Cool:7.16kW | T_cold:26.50°C
+2597.0s 356 [  707,500] R: -2348.43 | PUE:1.0971 | Viol: 652.2 | Cool:7.27kW | T_cold:25.87°C
+2605.6s 357 [  710,000] R:  -627.42 | PUE:1.0990 | Viol: 389.2 | Cool:7.42kW | T_cold:25.27°C
+2614.1s 358 [  712,500] R: -3639.48 | PUE:1.0964 | Viol: 741.0 | Cool:7.23kW | T_cold:26.11°C
+2623.1s 359 [  715,000] R: -2437.55 | PUE:1.0966 | Viol: 693.0 | Cool:7.24kW | T_cold:26.00°C
+2631.8s 360 [  717,500] R: -5522.20 | PUE:1.0956 | Viol: 829.2 | Cool:7.17kW | T_cold:26.42°C
+2640.5s 361 [  720,000] R: -4325.19 | PUE:1.0960 | Viol: 786.8 | Cool:7.19kW | T_cold:26.26°C
+2649.1s 362 [  722,500] R: -3566.02 | PUE:1.0964 | Viol: 744.2 | Cool:7.22kW | T_cold:26.11°C
+2658.1s 363 [  725,000] R:  -776.66 | PUE:1.0986 | Viol: 468.8 | Cool:7.38kW | T_cold:25.39°C
+2666.7s 364 [  727,500] R: -4218.99 | PUE:1.0967 | Viol: 735.0 | Cool:7.24kW | T_cold:26.06°C
+2675.3s 365 [  730,000] R: -1429.25 | PUE:1.0982 | Viol: 556.6 | Cool:7.36kW | T_cold:25.54°C
+2684.0s 366 [  732,500] R:  -576.91 | PUE:1.0999 | Viol: 146.4 | Cool:7.48kW | T_cold:25.06°C
+2692.7s 367 [  735,000] R:  -413.04 | PUE:1.1002 | Viol: 133.2 | Cool:7.50kW | T_cold:24.96°C
+2702.2s 368 [  737,500] R:  -475.38 | PUE:1.1019 | Viol: 151.6 | Cool:7.62kW | T_cold:24.67°C
+2710.8s 369 [  740,000] R:  -426.38 | PUE:1.1031 | Viol: 201.2 | Cool:7.70kW | T_cold:24.49°C
+2719.5s 370 [  742,500] R:  -390.92 | PUE:1.1054 | Viol:   0.0 | Cool:7.88kW | T_cold:24.01°C
+2728.2s 371 [  745,000] R:  -389.86 | PUE:1.1051 | Viol:   0.2 | Cool:7.86kW | T_cold:24.06°C
+2737.0s 372 [  747,500] R:  -602.37 | PUE:1.1014 | Viol: 275.4 | Cool:7.58kW | T_cold:24.80°C
+2746.0s 373 [  750,000] R:  -388.73 | PUE:1.1031 | Viol:  61.0 | Cool:7.71kW | T_cold:24.44°C
+2754.7s 374 [  752,500] R:  -394.28 | PUE:1.1062 | Viol:   0.0 | Cool:7.95kW | T_cold:23.85°C
+2763.7s 375 [  755,000] R:  -388.26 | PUE:1.1047 | Viol:   0.0 | Cool:7.83kW | T_cold:24.14°C
+2772.3s 376 [  757,500] R:  -402.95 | PUE:1.1086 | Viol:   0.0 | Cool:8.13kW | T_cold:23.54°C
+2781.2s 377 [  760,000] R:  -396.20 | PUE:1.1068 | Viol:   0.0 | Cool:7.99kW | T_cold:23.78°C
+2789.7s 378 [  762,500] R:  -384.87 | PUE:1.1036 | Viol:   0.0 | Cool:7.76kW | T_cold:24.26°C
+2798.4s 379 [  765,000] R:  -391.44 | PUE:1.1055 | Viol:   0.0 | Cool:7.89kW | T_cold:23.99°C
+2807.0s 380 [  767,500] R:  -390.33 | PUE:1.1052 | Viol:   0.0 | Cool:7.87kW | T_cold:24.03°C
+2815.8s 381 [  770,000] R:  -387.82 | PUE:1.1046 | Viol:   0.0 | Cool:7.82kW | T_cold:24.15°C
+2824.8s 382 [  772,500] R:  -387.10 | PUE:1.1045 | Viol:   0.0 | Cool:7.80kW | T_cold:24.23°C
+2833.4s 383 [  775,000] R:  -391.07 | PUE:1.1055 | Viol:   0.0 | Cool:7.88kW | T_cold:24.06°C
+2842.2s 384 [  777,500] R:  -399.72 | PUE:1.1079 | Viol:   0.0 | Cool:8.06kW | T_cold:23.71°C
+2850.8s 385 [  780,000] R:  -391.39 | PUE:1.1057 | Viol:   0.0 | Cool:7.89kW | T_cold:24.03°C
+2859.7s 386 [  782,500] R:  -399.26 | PUE:1.1078 | Viol:   0.0 | Cool:8.05kW | T_cold:23.71°C
+2868.2s 387 [  785,000] R:  -407.16 | PUE:1.1099 | Viol:   0.0 | Cool:8.21kW | T_cold:23.44°C
+2877.1s 388 [  787,500] R:  -401.71 | PUE:1.1084 | Viol:   0.0 | Cool:8.10kW | T_cold:23.63°C
+2885.7s 389 [  790,000] R:  -409.68 | PUE:1.1106 | Viol:   0.0 | Cool:8.26kW | T_cold:23.36°C
+2894.3s 390 [  792,500] R:  -407.96 | PUE:1.1100 | Viol:   0.0 | Cool:8.23kW | T_cold:23.39°C
+2903.3s 391 [  795,000] R:  -417.89 | PUE:1.1128 | Viol:   0.0 | Cool:8.43kW | T_cold:23.11°C
+2911.8s 392 [  797,500] R:  -409.92 | PUE:1.1106 | Viol:   0.0 | Cool:8.26kW | T_cold:23.35°C
+2920.3s 393 [  800,000] R:  -420.90 | PUE:1.1137 | Viol:   0.0 | Cool:8.48kW | T_cold:23.05°C
+2929.0s 394 [  802,500] R:  -407.22 | PUE:1.1099 | Viol:   0.0 | Cool:8.21kW | T_cold:23.44°C
+2937.9s 395 [  805,000] R:  -401.81 | PUE:1.1084 | Viol:   0.0 | Cool:8.10kW | T_cold:23.60°C
+2946.7s 396 [  807,500] R:  -397.74 | PUE:1.1073 | Viol:   0.0 | Cool:8.02kW | T_cold:23.74°C
+2955.4s 397 [  810,000] R:  -398.23 | PUE:1.1074 | Viol:   0.0 | Cool:8.03kW | T_cold:23.72°C
+2964.0s 398 [  812,500] R:  -386.77 | PUE:1.1043 | Viol:   0.0 | Cool:7.80kW | T_cold:24.19°C
+2972.5s 399 [  815,000] R:  -390.62 | PUE:1.1053 | Viol:   0.0 | Cool:7.88kW | T_cold:24.02°C
+2981.6s 400 [  817,500] R:  -383.45 | PUE:1.1034 | Viol:   0.0 | Cool:7.73kW | T_cold:24.35°C
+2990.2s 401 [  820,000] R:  -384.26 | PUE:1.1036 | Viol:   0.0 | Cool:7.75kW | T_cold:24.30°C
+2998.8s 402 [  822,500] R:  -392.32 | PUE:1.1058 | Viol:   0.0 | Cool:7.91kW | T_cold:23.98°C
+3007.4s 403 [  825,000] R:  -389.19 | PUE:1.1050 | Viol:   0.0 | Cool:7.85kW | T_cold:24.11°C
+3016.3s 404 [  827,500] R:  -395.47 | PUE:1.1067 | Viol:   0.0 | Cool:7.97kW | T_cold:23.85°C
+3024.9s 405 [  830,000] R:  -396.80 | PUE:1.1071 | Viol:   0.0 | Cool:8.00kW | T_cold:23.80°C
+3033.5s 406 [  832,500] R:  -404.86 | PUE:1.1092 | Viol:   0.0 | Cool:8.16kW | T_cold:23.51°C
+3042.2s 407 [  835,000] R:  -388.82 | PUE:1.1048 | Viol:   0.0 | Cool:7.84kW | T_cold:24.10°C
+3051.0s 408 [  837,500] R:  -382.89 | PUE:1.1032 | Viol:   0.0 | Cool:7.72kW | T_cold:24.35°C
+3060.0s 409 [  840,000] R:  -376.48 | PUE:1.1013 | Viol:   4.8 | Cool:7.59kW | T_cold:24.72°C
+3068.6s 410 [  842,500] R:  -375.80 | PUE:1.0997 | Viol: 179.6 | Cool:7.47kW | T_cold:25.08°C
+3077.1s 411 [  845,000] R:  -375.01 | PUE:1.1009 | Viol:  20.4 | Cool:7.56kW | T_cold:24.81°C
+3085.8s 412 [  847,500] R:  -375.58 | PUE:1.1006 | Viol:  77.4 | Cool:7.53kW | T_cold:24.87°C
+3094.7s 413 [  850,000] R:  -386.70 | PUE:1.1042 | Viol:   0.0 | Cool:7.80kW | T_cold:24.17°C
+3103.2s 414 [  852,500] R:  -392.23 | PUE:1.1057 | Viol:   0.0 | Cool:7.91kW | T_cold:23.94°C
+3111.8s 415 [  855,000] R:  -399.96 | PUE:1.1078 | Viol:   0.0 | Cool:8.07kW | T_cold:23.64°C
+3120.3s 416 [  857,500] R:  -392.24 | PUE:1.1057 | Viol:   0.0 | Cool:7.91kW | T_cold:23.94°C
+3128.8s 417 [  860,000] R:  -382.45 | PUE:1.1030 | Viol:   0.0 | Cool:7.71kW | T_cold:24.39°C
+3137.8s 418 [  862,500] R:  -392.82 | PUE:1.1059 | Viol:   0.0 | Cool:7.92kW | T_cold:23.91°C
+3146.4s 419 [  865,000] R:  -394.64 | PUE:1.1063 | Viol:   0.0 | Cool:7.96kW | T_cold:23.83°C
+3155.0s 420 [  867,500] R:  -393.22 | PUE:1.1059 | Viol:   0.0 | Cool:7.93kW | T_cold:23.88°C
+3164.1s 421 [  870,000] R:  -391.37 | PUE:1.1054 | Viol:   0.0 | Cool:7.89kW | T_cold:23.97°C
+3173.2s 422 [  872,500] R:  -389.17 | PUE:1.1048 | Viol:   0.0 | Cool:7.85kW | T_cold:24.06°C
+3181.9s 423 [  875,000] R:  -393.16 | PUE:1.1060 | Viol:   0.0 | Cool:7.93kW | T_cold:23.90°C
+3190.6s 424 [  877,500] R:  -388.98 | PUE:1.1048 | Viol:   0.0 | Cool:7.84kW | T_cold:24.09°C
+3199.3s 425 [  880,000] R:  -394.56 | PUE:1.1064 | Viol:   0.0 | Cool:7.96kW | T_cold:23.85°C
+3208.1s 426 [  882,500] R:  -388.98 | PUE:1.1048 | Viol:   0.0 | Cool:7.84kW | T_cold:24.08°C
+3217.2s 427 [  885,000] R:  -394.20 | PUE:1.1062 | Viol:   0.0 | Cool:7.95kW | T_cold:23.85°C
+3225.8s 428 [  887,500] R:  -382.58 | PUE:1.1031 | Viol:   0.0 | Cool:7.72kW | T_cold:24.36°C
+3234.5s 429 [  890,000] R:  -381.53 | PUE:1.1028 | Viol:   0.0 | Cool:7.69kW | T_cold:24.41°C
+3243.5s 430 [  892,500] R:  -374.65 | PUE:1.1009 | Viol:   5.0 | Cool:7.56kW | T_cold:24.79°C
+3253.1s 431 [  895,000] R:  -437.05 | PUE:1.0996 | Viol: 333.6 | Cool:7.46kW | T_cold:25.13°C
+3261.9s 432 [  897,500] R:  -373.95 | PUE:1.1002 | Viol:  90.4 | Cool:7.51kW | T_cold:24.95°C
+3270.7s 433 [  900,000] R:  -421.89 | PUE:1.1005 | Viol: 155.0 | Cool:7.52kW | T_cold:24.91°C
+3279.5s 434 [  902,500] R:  -423.87 | PUE:1.1001 | Viol: 257.4 | Cool:7.50kW | T_cold:25.01°C
+3288.1s 435 [  905,000] R:  -557.52 | PUE:1.0992 | Viol: 417.2 | Cool:7.43kW | T_cold:25.24°C
+3297.2s 436 [  907,500] R:  -583.44 | PUE:1.0991 | Viol: 399.2 | Cool:7.42kW | T_cold:25.25°C
+3305.7s 437 [  910,000] R: -1755.57 | PUE:1.0975 | Viol: 636.0 | Cool:7.30kW | T_cold:25.75°C
+3314.5s 438 [  912,500] R: -2119.16 | PUE:1.0973 | Viol: 663.0 | Cool:7.29kW | T_cold:25.82°C
+3323.2s 439 [  915,000] R: -1861.50 | PUE:1.0973 | Viol: 658.2 | Cool:7.29kW | T_cold:25.79°C
+3331.9s 440 [  917,500] R:  -886.58 | PUE:1.0984 | Viol: 522.8 | Cool:7.37kW | T_cold:25.46°C
+3340.8s 441 [  920,000] R:  -469.97 | PUE:1.0998 | Viol: 287.0 | Cool:7.47kW | T_cold:25.09°C
+3349.7s 442 [  922,500] R:  -485.28 | PUE:1.0996 | Viol: 287.0 | Cool:7.46kW | T_cold:25.13°C
+3358.5s 443 [  925,000] R:  -386.63 | PUE:1.1008 | Viol: 122.2 | Cool:7.55kW | T_cold:24.84°C
+3367.5s 444 [  927,500] R: -1433.30 | PUE:1.0975 | Viol: 600.2 | Cool:7.31kW | T_cold:25.70°C
+3376.7s 445 [  930,000] R: -1071.60 | PUE:1.0980 | Viol: 569.8 | Cool:7.34kW | T_cold:25.57°C
+3385.5s 446 [  932,500] R: -1114.23 | PUE:1.0982 | Viol: 556.6 | Cool:7.35kW | T_cold:25.53°C
+3394.4s 447 [  935,000] R: -2009.23 | PUE:1.0974 | Viol: 655.2 | Cool:7.29kW | T_cold:25.79°C
+3403.3s 448 [  937,500] R: -2775.22 | PUE:1.0965 | Viol: 728.8 | Cool:7.24kW | T_cold:26.04°C
+3411.9s 449 [  940,000] R:  -862.75 | PUE:1.0979 | Viol: 544.0 | Cool:7.34kW | T_cold:25.57°C
+3421.4s 450 [  942,500] R:  -619.05 | PUE:1.0984 | Viol: 474.2 | Cool:7.37kW | T_cold:25.42°C
+3430.1s 451 [  945,000] R:  -564.85 | PUE:1.0985 | Viol: 460.0 | Cool:7.38kW | T_cold:25.39°C
+3438.9s 452 [  947,500] R:  -650.64 | PUE:1.0982 | Viol: 492.4 | Cool:7.36kW | T_cold:25.46°C
+3447.7s 453 [  950,000] R:  -507.08 | PUE:1.0989 | Viol: 427.8 | Cool:7.41kW | T_cold:25.31°C
+3456.8s 454 [  952,500] R:  -746.47 | PUE:1.0981 | Viol: 529.2 | Cool:7.35kW | T_cold:25.52°C
+3465.5s 455 [  955,000] R:  -994.83 | PUE:1.0971 | Viol: 600.6 | Cool:7.29kW | T_cold:25.77°C
+3474.5s 456 [  957,500] R:  -578.07 | PUE:1.0981 | Viol: 471.0 | Cool:7.36kW | T_cold:25.48°C
+3483.1s 457 [  960,000] R:  -511.26 | PUE:1.0989 | Viol: 401.0 | Cool:7.41kW | T_cold:25.30°C
+3492.3s 458 [  962,500] R:  -416.88 | PUE:1.0992 | Viol: 314.4 | Cool:7.44kW | T_cold:25.19°C
+3501.6s 459 [  965,000] R: -1119.96 | PUE:1.0970 | Viol: 623.6 | Cool:7.28kW | T_cold:25.82°C
+3510.4s 460 [  967,500] R:  -371.67 | PUE:1.0999 | Viol:  24.6 | Cool:7.49kW | T_cold:24.99°C
+3519.2s 461 [  970,000] R:  -382.42 | PUE:1.0994 | Viol: 207.2 | Cool:7.45kW | T_cold:25.13°C
+3527.9s 462 [  972,500] R:  -377.95 | PUE:1.1018 | Viol:   0.0 | Cool:7.62kW | T_cold:24.60°C
+3537.1s 463 [  975,000] R:  -371.07 | PUE:1.0995 | Viol:  39.8 | Cool:7.46kW | T_cold:25.09°C
+3546.2s 464 [  977,500] R:  -677.15 | PUE:1.0977 | Viol: 514.8 | Cool:7.33kW | T_cold:25.60°C
+3554.9s 465 [  980,000] R:  -443.36 | PUE:1.0985 | Viol: 384.2 | Cool:7.39kW | T_cold:25.36°C
+3563.7s 466 [  982,500] R:  -520.43 | PUE:1.0979 | Viol: 448.8 | Cool:7.34kW | T_cold:25.51°C
+3572.5s 467 [  985,000] R: -2486.60 | PUE:1.0958 | Viol: 765.4 | Cool:7.19kW | T_cold:26.24°C
+3581.5s 468 [  987,500] R: -1696.96 | PUE:1.0966 | Viol: 681.0 | Cool:7.24kW | T_cold:25.96°C
+3590.3s 469 [  990,000] R:  -980.82 | PUE:1.0973 | Viol: 580.8 | Cool:7.30kW | T_cold:25.71°C
+3599.0s 470 [  992,500] R:  -914.92 | PUE:1.0975 | Viol: 574.6 | Cool:7.31kW | T_cold:25.67°C
+3607.8s 471 [  995,000] R:  -591.23 | PUE:1.0982 | Viol: 469.2 | Cool:7.36kW | T_cold:25.47°C
+3616.9s 472 [  997,500] R: -1962.84 | PUE:1.0960 | Viol: 734.4 | Cool:7.20kW | T_cold:26.15°C
+3625.7s 473 [1,000,000] R:  -988.57 | PUE:1.0969 | Viol: 613.6 | Cool:7.27kW | T_cold:25.82°C
+3626.6s 474 
+3626.6s 475 ✅ PPO done in 59.1 min
+3626.9s 476 =================================================================
+3626.9s 477 SAC | Papers 11, 14 (Phyllis, LyaSafe) | Max-entropy off-policy
+3626.9s 478 =================================================================
+3626.9s 479 No VecNormalize — raw env (off-policy: replay buffer sees raw rewards)
+3662.3s 480 [    5,000] R:  -206.02 | PUE:1.1912 | Viol:   0.0 | Cool:14.59kW | T_cold:19.68°C
+3717.8s 481 [   10,000] R:  -169.56 | PUE:1.1579 | Viol:   0.0 | Cool:12.00kW | T_cold:19.94°C
+3772.9s 482 [   15,000] R:  -144.58 | PUE:1.1362 | Viol:   0.0 | Cool:10.21kW | T_cold:20.27°C
+3828.2s 483 [   20,000] R:  -163.88 | PUE:1.1515 | Viol:   0.0 | Cool:11.49kW | T_cold:20.04°C
+3883.6s 484 [   25,000] R:  -153.73 | PUE:1.1449 | Viol:   0.0 | Cool:10.85kW | T_cold:20.03°C
+3938.6s 485 [   30,000] R:  -169.83 | PUE:1.1582 | Viol:   3.8 | Cool:11.85kW | T_cold:19.97°C
+3995.1s 486 [   35,000] R:  -191.72 | PUE:1.1422 | Viol:   8.2 | Cool:10.87kW | T_cold:21.49°C
+4049.7s 487 [   40,000] R:  -144.82 | PUE:1.1336 | Viol:   0.0 | Cool:10.27kW | T_cold:21.80°C
+4105.0s 488 [   45,000] R:  -169.90 | PUE:1.1345 | Viol:  26.6 | Cool:10.23kW | T_cold:22.71°C
+4160.3s 489 [   50,000] R:  -141.35 | PUE:1.1308 | Viol:   0.0 | Cool:10.01kW | T_cold:20.78°C
+4215.5s 490 [   55,000] R:  -157.14 | PUE:1.1448 | Viol:   0.0 | Cool:11.14kW | T_cold:20.12°C
+4270.7s 491 [   60,000] R:  -117.40 | PUE:1.1099 | Viol:   0.0 | Cool:8.30kW | T_cold:22.05°C
+4325.4s 492 [   65,000] R:  -110.29 | PUE:1.1031 | Viol:   0.0 | Cool:7.80kW | T_cold:23.04°C
+4379.4s 493 [   70,000] R:  -113.66 | PUE:1.1063 | Viol:   0.0 | Cool:8.04kW | T_cold:22.33°C
+4433.6s 494 [   75,000] R:  -111.89 | PUE:1.1049 | Viol:   0.4 | Cool:7.91kW | T_cold:22.43°C
+4488.1s 495 [   80,000] R:  -114.04 | PUE:1.1046 | Viol:   1.0 | Cool:7.90kW | T_cold:22.75°C
+4543.6s 496 [   85,000] R:  -112.77 | PUE:1.1055 | Viol:   0.0 | Cool:7.97kW | T_cold:22.36°C
+4599.4s 497 [   90,000] R:  -110.67 | PUE:1.1036 | Viol:   0.0 | Cool:7.82kW | T_cold:22.68°C
+4654.9s 498 [   95,000] R:  -109.24 | PUE:1.1022 | Viol:   0.0 | Cool:7.72kW | T_cold:22.84°C
+4710.3s 499 [  100,000] R:  -109.87 | PUE:1.1028 | Viol:   0.0 | Cool:7.77kW | T_cold:22.84°C
+4766.1s 500 [  105,000] R:  -112.85 | PUE:1.1058 | Viol:   0.2 | Cool:7.97kW | T_cold:22.29°C
+4821.1s 501 [  110,000] R:  -111.45 | PUE:1.1037 | Viol:   1.4 | Cool:7.82kW | T_cold:22.80°C
+4876.7s 502 [  115,000] R:  -112.50 | PUE:1.1055 | Viol:   0.0 | Cool:7.95kW | T_cold:22.48°C
+4932.6s 503 [  120,000] R:  -107.63 | PUE:1.1010 | Viol:   0.0 | Cool:7.60kW | T_cold:23.15°C
+4988.5s 504 [  125,000] R:  -109.02 | PUE:1.1022 | Viol:   0.0 | Cool:7.70kW | T_cold:23.16°C
+5044.5s 505 [  130,000] R:  -107.96 | PUE:1.1013 | Viol:   0.0 | Cool:7.63kW | T_cold:23.13°C
+5100.1s 506 [  135,000] R:  -106.95 | PUE:1.1003 | Viol:   0.0 | Cool:7.56kW | T_cold:23.35°C
+5155.9s 507 [  140,000] R:  -103.43 | PUE:1.0970 | Viol:   0.0 | Cool:7.31kW | T_cold:24.21°C
+5211.9s 508 [  145,000] R:  -105.49 | PUE:1.0991 | Viol:   0.0 | Cool:7.45kW | T_cold:23.62°C
+5268.0s 509 [  150,000] R:  -105.24 | PUE:1.0988 | Viol:   0.0 | Cool:7.43kW | T_cold:23.70°C
+5323.3s 510 [  155,000] R:  -105.40 | PUE:1.0988 | Viol:   0.0 | Cool:7.45kW | T_cold:23.78°C
+5378.8s 511 [  160,000] R:  -104.13 | PUE:1.0977 | Viol:   0.0 | Cool:7.36kW | T_cold:24.05°C
+5433.9s 512 [  165,000] R:  -106.87 | PUE:1.1002 | Viol:   0.0 | Cool:7.55kW | T_cold:23.25°C
+5489.8s 513 [  170,000] R:  -105.95 | PUE:1.0992 | Viol:   0.0 | Cool:7.49kW | T_cold:23.83°C
+5546.0s 514 [  175,000] R:  -105.05 | PUE:1.0984 | Viol:   0.0 | Cool:7.42kW | T_cold:23.82°C
+5599.9s 515 [  180,000] R:  -105.18 | PUE:1.0986 | Viol:   0.0 | Cool:7.43kW | T_cold:23.88°C
+5653.6s 516 [  185,000] R:  -106.14 | PUE:1.0994 | Viol:   0.0 | Cool:7.50kW | T_cold:23.48°C
+5708.0s 517 [  190,000] R:  -106.35 | PUE:1.0997 | Viol:   0.0 | Cool:7.52kW | T_cold:23.33°C
+5762.8s 518 [  195,000] R:  -106.13 | PUE:1.0995 | Viol:   0.0 | Cool:7.50kW | T_cold:23.45°C
+5817.8s 519 [  200,000] R:  -105.86 | PUE:1.0992 | Viol:   0.0 | Cool:7.48kW | T_cold:23.58°C
+5873.4s 520 [  205,000] R:  -106.30 | PUE:1.0996 | Viol:   0.0 | Cool:7.51kW | T_cold:23.49°C
+5928.4s 521 [  210,000] R:  -104.97 | PUE:1.0984 | Viol:   0.0 | Cool:7.42kW | T_cold:23.81°C
+5983.7s 522 [  215,000] R:  -106.24 | PUE:1.0997 | Viol:   0.0 | Cool:7.51kW | T_cold:23.46°C
+6038.9s 523 [  220,000] R:  -106.55 | PUE:1.1000 | Viol:   0.0 | Cool:7.53kW | T_cold:23.35°C
+6094.6s 524 [  225,000] R:  -106.39 | PUE:1.0998 | Viol:   0.0 | Cool:7.52kW | T_cold:23.48°C
+6150.2s 525 [  230,000] R:  -107.62 | PUE:1.1009 | Viol:   0.0 | Cool:7.60kW | T_cold:23.34°C
+6205.7s 526 [  235,000] R:  -106.37 | PUE:1.0998 | Viol:   0.0 | Cool:7.52kW | T_cold:23.39°C
+6261.3s 527 [  240,000] R:  -108.11 | PUE:1.1013 | Viol:   0.0 | Cool:7.64kW | T_cold:23.45°C
+6316.6s 528 [  245,000] R:  -106.48 | PUE:1.0999 | Viol:   0.0 | Cool:7.52kW | T_cold:23.54°C
+6372.0s 529 [  250,000] R:  -108.11 | PUE:1.1014 | Viol:   0.0 | Cool:7.64kW | T_cold:23.13°C
+6427.2s 530 [  255,000] R:  -107.27 | PUE:1.1006 | Viol:   0.0 | Cool:7.58kW | T_cold:23.42°C
+6482.5s 531 [  260,000] R:  -105.67 | PUE:1.0992 | Viol:   0.0 | Cool:7.47kW | T_cold:23.62°C
+6537.4s 532 [  265,000] R:  -105.50 | PUE:1.0989 | Viol:   0.0 | Cool:7.45kW | T_cold:23.65°C
+6592.1s 533 [  270,000] R:  -106.02 | PUE:1.0995 | Viol:   0.0 | Cool:7.49kW | T_cold:23.84°C
+6647.4s 534 [  275,000] R:  -108.12 | PUE:1.1014 | Viol:   0.0 | Cool:7.64kW | T_cold:23.17°C
+6703.2s 535 [  280,000] R:  -106.10 | PUE:1.0996 | Viol:   0.0 | Cool:7.50kW | T_cold:23.46°C
+6758.7s 536 [  285,000] R:  -107.04 | PUE:1.1005 | Viol:   0.0 | Cool:7.56kW | T_cold:23.27°C
+6814.4s 537 [  290,000] R:  -108.12 | PUE:1.1014 | Viol:   0.0 | Cool:7.64kW | T_cold:23.39°C
+6869.3s 538 [  295,000] R:  -105.25 | PUE:1.0988 | Viol:   0.0 | Cool:7.43kW | T_cold:23.65°C
+6924.4s 539 [  300,000] R:  -108.68 | PUE:1.1019 | Viol:   0.0 | Cool:7.68kW | T_cold:23.27°C
+6979.9s 540 [  305,000] R:  -108.12 | PUE:1.1016 | Viol:   0.0 | Cool:7.64kW | T_cold:23.21°C
+7035.7s 541 [  310,000] R:  -108.12 | PUE:1.1015 | Viol:   0.0 | Cool:7.64kW | T_cold:23.21°C
+7091.4s 542 [  315,000] R:  -107.80 | PUE:1.1013 | Viol:   0.0 | Cool:7.61kW | T_cold:23.16°C
+7147.0s 543 [  320,000] R:  -109.13 | PUE:1.1025 | Viol:   0.0 | Cool:7.71kW | T_cold:22.99°C
+7202.6s 544 [  325,000] R:  -108.90 | PUE:1.1023 | Viol:   0.0 | Cool:7.69kW | T_cold:23.08°C
+7257.8s 545 [  330,000] R:  -108.98 | PUE:1.1024 | Viol:   0.0 | Cool:7.70kW | T_cold:23.01°C
+7313.1s 546 [  335,000] R:  -110.48 | PUE:1.1038 | Viol:   0.0 | Cool:7.80kW | T_cold:22.96°C
+7368.0s 547 [  340,000] R:  -109.07 | PUE:1.1025 | Viol:   0.0 | Cool:7.70kW | T_cold:22.93°C
+7423.6s 548 [  345,000] R:  -110.44 | PUE:1.1037 | Viol:   0.0 | Cool:7.80kW | T_cold:22.80°C
+7479.0s 549 [  350,000] R:  -110.35 | PUE:1.1036 | Viol:   0.0 | Cool:7.80kW | T_cold:22.90°C
+7533.3s 550 [  355,000] R:  -109.19 | PUE:1.1026 | Viol:   0.0 | Cool:7.71kW | T_cold:23.06°C
+7587.9s 551 [  360,000] R:  -105.98 | PUE:1.0999 | Viol:   0.0 | Cool:7.48kW | T_cold:23.59°C
+7642.7s 552 [  365,000] R:  -110.57 | PUE:1.1041 | Viol:   0.0 | Cool:7.81kW | T_cold:22.70°C
+7698.4s 553 [  370,000] R:  -111.84 | PUE:1.1052 | Viol:   0.0 | Cool:7.90kW | T_cold:22.57°C
+7753.6s 554 [  375,000] R:  -112.87 | PUE:1.1060 | Viol:   0.0 | Cool:7.97kW | T_cold:22.43°C
+7807.9s 555 [  380,000] R:  -112.48 | PUE:1.1057 | Viol:   0.0 | Cool:7.94kW | T_cold:22.50°C
+7862.3s 556 [  385,000] R:  -108.56 | PUE:1.1021 | Viol:   0.0 | Cool:7.67kW | T_cold:23.18°C
+7916.2s 557 [  390,000] R:  -111.60 | PUE:1.1052 | Viol:   0.0 | Cool:7.88kW | T_cold:22.80°C
+7970.7s 558 [  395,000] R:  -115.45 | PUE:1.0993 | Viol:  35.4 | Cool:7.45kW | T_cold:24.22°C
+8026.2s 559 [  400,000] R:  -415.88 | PUE:1.1014 | Viol:  20.2 | Cool:7.62kW | T_cold:23.61°C
+8080.9s 560 [  405,000] R:  -102.56 | PUE:1.0964 | Viol:   0.0 | Cool:7.24kW | T_cold:24.61°C
+8136.1s 561 [  410,000] R:  -106.21 | PUE:1.0997 | Viol:   0.0 | Cool:7.50kW | T_cold:23.87°C
+8191.2s 562 [  415,000] R:  -105.16 | PUE:1.0987 | Viol:   0.0 | Cool:7.43kW | T_cold:23.98°C
+8246.4s 563 [  420,000] R:  -104.02 | PUE:1.0976 | Viol:   0.0 | Cool:7.35kW | T_cold:24.13°C
+8301.5s 564 [  425,000] R:  -103.29 | PUE:1.0970 | Viol:   0.0 | Cool:7.30kW | T_cold:24.20°C
+8356.3s 565 [  430,000] R:  -105.26 | PUE:1.0987 | Viol:   0.0 | Cool:7.44kW | T_cold:23.92°C
+8410.7s 566 [  435,000] R:  -105.09 | PUE:1.0986 | Viol:   0.0 | Cool:7.43kW | T_cold:23.82°C
+8466.2s 567 [  440,000] R:  -104.69 | PUE:1.0983 | Viol:   0.0 | Cool:7.40kW | T_cold:23.83°C
+8521.1s 568 [  445,000] R:  -105.94 | PUE:1.0994 | Viol:   0.0 | Cool:7.49kW | T_cold:23.56°C
+8576.1s 569 [  450,000] R:  -105.30 | PUE:1.0988 | Viol:   0.0 | Cool:7.44kW | T_cold:23.76°C
+8631.1s 570 [  455,000] R:  -105.18 | PUE:1.0987 | Viol:   0.0 | Cool:7.43kW | T_cold:23.83°C
+8686.2s 571 [  460,000] R:  -104.00 | PUE:1.0975 | Viol:   0.0 | Cool:7.35kW | T_cold:23.95°C
+8741.0s 572 [  465,000] R:  -105.02 | PUE:1.0985 | Viol:   0.0 | Cool:7.42kW | T_cold:23.87°C
+8796.1s 573 [  470,000] R:  -104.46 | PUE:1.0979 | Viol:   0.0 | Cool:7.38kW | T_cold:23.96°C
+8851.3s 574 [  475,000] R:  -103.84 | PUE:1.0973 | Viol:   0.0 | Cool:7.34kW | T_cold:24.08°C
+8906.7s 575 [  480,000] R:  -104.40 | PUE:1.0978 | Viol:   0.0 | Cool:7.38kW | T_cold:24.01°C
+8962.3s 576 [  485,000] R:  -104.24 | PUE:1.0977 | Viol:   0.0 | Cool:7.37kW | T_cold:24.05°C
+9018.0s 577 [  490,000] R:  -104.25 | PUE:1.0977 | Viol:   0.0 | Cool:7.37kW | T_cold:24.05°C
+9073.0s 578 [  495,000] R:  -104.74 | PUE:1.0982 | Viol:   0.0 | Cool:7.40kW | T_cold:23.93°C
+9126.8s 579 [  500,000] R:  -104.14 | PUE:1.0976 | Viol:   0.0 | Cool:7.36kW | T_cold:24.07°C
+9126.8s 580 
+9126.8s 581 ✅ SAC done in 91.7 min
+9127.1s 582 =================================================================
+9127.1s 583 TD3 | Papers 4, 7 (Safari) | Twin critics + delayed updates
+9127.1s 584 =================================================================
+9127.1s 585 No VecNormalize — raw env
+9146.6s 586 [    5,000] R:  -314.77 | PUE:1.3011 | Viol:   0.0 | Cool:22.16kW | T_cold:21.24°C
+9176.7s 587 [   10,000] R:  -296.20 | PUE:1.2495 | Viol:  14.4 | Cool:18.63kW | T_cold:20.58°C
+9207.0s 588 [   15,000] R:  -514.16 | PUE:1.2928 | Viol:  62.8 | Cool:21.64kW | T_cold:23.06°C
+9237.2s 589 [   20,000] R:  -158.96 | PUE:1.1479 | Viol:   0.2 | Cool:11.25kW | T_cold:20.60°C
+9267.3s 590 [   25,000] R:  -203.06 | PUE:1.1869 | Viol:   0.0 | Cool:14.40kW | T_cold:22.44°C
+9297.5s 591 [   30,000] R:  -294.59 | PUE:1.1688 | Viol:  41.6 | Cool:12.62kW | T_cold:21.40°C
+9327.9s 592 [   35,000] R:  -149.44 | PUE:1.1388 | Viol:   0.4 | Cool:10.58kW | T_cold:22.52°C
+9358.4s 593 [   40,000] R:  -163.01 | PUE:1.1500 | Viol:   0.0 | Cool:11.56kW | T_cold:23.87°C
+9388.7s 594 [   45,000] R:  -135.96 | PUE:1.1108 | Viol:  43.8 | Cool:8.40kW | T_cold:23.45°C
+9419.2s 595 [   50,000] R:  -213.33 | PUE:1.1352 | Viol:  54.6 | Cool:10.58kW | T_cold:25.59°C
+9449.5s 596 [   55,000] R:  -171.76 | PUE:1.1568 | Viol:   0.0 | Cool:12.20kW | T_cold:22.52°C
+9480.2s 597 [   60,000] R:  -158.36 | PUE:1.1454 | Viol:   0.0 | Cool:11.24kW | T_cold:20.61°C
+9510.9s 598 [   65,000] R:  -130.68 | PUE:1.1217 | Viol:   0.0 | Cool:9.25kW | T_cold:20.43°C
+9541.8s 599 [   70,000] R:  -126.34 | PUE:1.1181 | Viol:   0.0 | Cool:8.93kW | T_cold:20.60°C
+9572.2s 600 [   75,000] R:  -120.45 | PUE:1.1126 | Viol:   0.0 | Cool:8.52kW | T_cold:21.08°C
+9602.6s 601 [   80,000] R:  -113.25 | PUE:1.1059 | Viol:   0.0 | Cool:8.01kW | T_cold:22.00°C
+9633.0s 602 [   85,000] R:  -115.06 | PUE:1.1078 | Viol:   0.0 | Cool:8.13kW | T_cold:22.33°C
+9663.4s 603 [   90,000] R:  -113.99 | PUE:1.1065 | Viol:   0.0 | Cool:8.06kW | T_cold:22.36°C
+9693.9s 604 [   95,000] R:  -124.62 | PUE:1.1159 | Viol:   0.0 | Cool:8.82kW | T_cold:20.88°C
+9724.4s 605 [  100,000] R:  -120.23 | PUE:1.1119 | Viol:   0.0 | Cool:8.51kW | T_cold:21.50°C
+9754.7s 606 [  105,000] R:  -144.56 | PUE:1.1332 | Viol:   0.0 | Cool:10.25kW | T_cold:20.97°C
+9785.0s 607 [  110,000] R:  -114.53 | PUE:1.1068 | Viol:   0.0 | Cool:8.10kW | T_cold:22.01°C
+9815.2s 608 [  115,000] R:  -112.68 | PUE:1.1056 | Viol:   0.0 | Cool:7.96kW | T_cold:22.05°C
+9845.6s 609 [  120,000] R:  -110.74 | PUE:1.1037 | Viol:   0.0 | Cool:7.83kW | T_cold:22.26°C
+9876.0s 610 [  125,000] R:  -112.65 | PUE:1.1054 | Viol:   0.0 | Cool:7.96kW | T_cold:22.03°C
+9906.2s 611 [  130,000] R:  -108.89 | PUE:1.1020 | Viol:   0.0 | Cool:7.70kW | T_cold:22.54°C
+9936.6s 612 [  135,000] R:  -108.97 | PUE:1.1020 | Viol:   0.0 | Cool:7.70kW | T_cold:22.54°C
+9966.8s 613 [  140,000] R:  -112.05 | PUE:1.1051 | Viol:   0.0 | Cool:7.92kW | T_cold:22.00°C
+9997.2s 614 [  145,000] R:  -116.06 | PUE:1.1089 | Viol:   0.0 | Cool:8.20kW | T_cold:21.47°C
+10027.2s 615 [  150,000] R:  -116.29 | PUE:1.1092 | Viol:   0.0 | Cool:8.22kW | T_cold:21.43°C
+10057.4s 616 [  155,000] R:  -113.60 | PUE:1.1066 | Viol:   0.0 | Cool:8.03kW | T_cold:21.73°C
+10087.6s 617 [  160,000] R:  -116.36 | PUE:1.1092 | Viol:   0.0 | Cool:8.22kW | T_cold:21.39°C
+10117.7s 618 [  165,000] R:  -116.24 | PUE:1.1091 | Viol:   0.0 | Cool:8.21kW | T_cold:21.40°C
+10148.0s 619 [  170,000] R:  -115.39 | PUE:1.1079 | Viol:   0.0 | Cool:8.16kW | T_cold:21.64°C
+10178.2s 620 [  175,000] R:  -116.98 | PUE:1.1097 | Viol:   0.0 | Cool:8.27kW | T_cold:21.37°C
+10208.7s 621 [  180,000] R:  -115.66 | PUE:1.1083 | Viol:   0.0 | Cool:8.18kW | T_cold:21.61°C
+10239.2s 622 [  185,000] R:  -119.95 | PUE:1.1125 | Viol:   0.0 | Cool:8.48kW | T_cold:21.07°C
+10269.7s 623 [  190,000] R:  -117.89 | PUE:1.1106 | Viol:   0.0 | Cool:8.33kW | T_cold:21.25°C
+10299.8s 624 [  195,000] R:  -115.83 | PUE:1.1087 | Viol:   0.0 | Cool:8.18kW | T_cold:21.45°C
+10330.3s 625 [  200,000] R:  -114.71 | PUE:1.1076 | Viol:   0.0 | Cool:8.11kW | T_cold:21.60°C
+10361.1s 626 [  205,000] R:  -117.38 | PUE:1.1101 | Viol:   0.0 | Cool:8.29kW | T_cold:21.30°C
+10391.4s 627 [  210,000] R:  -120.49 | PUE:1.1129 | Viol:   0.0 | Cool:8.52kW | T_cold:21.01°C
+10421.9s 628 [  215,000] R:  -118.19 | PUE:1.1103 | Viol:   0.0 | Cool:8.36kW | T_cold:21.47°C
+10452.8s 629 [  220,000] R:  -126.45 | PUE:1.1165 | Viol:   0.0 | Cool:8.79kW | T_cold:21.22°C
+10483.3s 630 [  225,000] R:  -111.33 | PUE:1.1042 | Viol:   0.0 | Cool:7.87kW | T_cold:22.17°C
+10514.2s 631 [  230,000] R:  -114.78 | PUE:1.1073 | Viol:   0.0 | Cool:8.12kW | T_cold:21.69°C
+10544.4s 632 [  235,000] R:  -109.62 | PUE:1.1025 | Viol:   0.0 | Cool:7.75kW | T_cold:22.43°C
+10575.2s 633 [  240,000] R:  -108.64 | PUE:1.1016 | Viol:   0.0 | Cool:7.68kW | T_cold:22.60°C
+10605.9s 634 [  245,000] R:  -108.18 | PUE:1.1013 | Viol:   0.0 | Cool:7.65kW | T_cold:22.67°C
+10636.4s 635 [  250,000] R:  -105.16 | PUE:1.0985 | Viol:   0.0 | Cool:7.43kW | T_cold:23.32°C
+10666.8s 636 [  255,000] R:  -111.28 | PUE:1.1038 | Viol:   0.0 | Cool:7.87kW | T_cold:23.00°C
+10697.8s 637 [  260,000] R:  -109.80 | PUE:1.1023 | Viol:   0.0 | Cool:7.77kW | T_cold:23.10°C
+10729.1s 638 [  265,000] R:  -106.69 | PUE:1.0998 | Viol:   0.0 | Cool:7.54kW | T_cold:23.16°C
+10759.7s 639 [  270,000] R:  -110.27 | PUE:1.1032 | Viol:   0.0 | Cool:7.79kW | T_cold:22.35°C
+10789.8s 640 [  275,000] R:  -112.29 | PUE:1.1049 | Viol:   0.0 | Cool:7.94kW | T_cold:22.15°C
+10820.3s 641 [  280,000] R:  -110.26 | PUE:1.1030 | Viol:   0.0 | Cool:7.80kW | T_cold:22.57°C
+10851.1s 642 [  285,000] R:  -107.88 | PUE:1.1010 | Viol:   0.0 | Cool:7.63kW | T_cold:22.95°C
+10881.6s 643 [  290,000] R:  -108.66 | PUE:1.1019 | Viol:   0.0 | Cool:7.68kW | T_cold:23.17°C
+10912.3s 644 [  295,000] R:  -104.52 | PUE:1.0981 | Viol:   0.0 | Cool:7.38kW | T_cold:23.42°C
+10942.7s 645 [  300,000] R: -7596.87 | PUE:1.0918 | Viol: 381.0 | Cool:6.92kW | T_cold:27.96°C
+10972.8s 646 [  305,000] R:  -104.70 | PUE:1.0979 | Viol:   0.0 | Cool:7.40kW | T_cold:23.64°C
+11003.1s 647 [  310,000] R:  -105.16 | PUE:1.0983 | Viol:   0.4 | Cool:7.43kW | T_cold:23.69°C
+11033.3s 648 [  315,000] R:  -108.13 | PUE:1.1013 | Viol:   0.0 | Cool:7.64kW | T_cold:22.70°C
+11063.7s 649 [  320,000] R:  -105.54 | PUE:1.0987 | Viol:   0.0 | Cool:7.46kW | T_cold:23.50°C
+11094.2s 650 [  325,000] R:  -107.05 | PUE:1.1000 | Viol:   0.0 | Cool:7.57kW | T_cold:23.13°C
+11124.8s 651 [  330,000] R:  -105.73 | PUE:1.0988 | Viol:   0.0 | Cool:7.48kW | T_cold:23.37°C
+11155.2s 652 [  335,000] R:  -105.62 | PUE:1.0988 | Viol:   0.0 | Cool:7.47kW | T_cold:23.35°C
+11185.8s 653 [  340,000] R:  -107.05 | PUE:1.1002 | Viol:   0.0 | Cool:7.57kW | T_cold:22.92°C
+11216.2s 654 [  345,000] R:  -105.56 | PUE:1.0989 | Viol:   0.0 | Cool:7.46kW | T_cold:23.21°C
+11246.6s 655 [  350,000] R:  -105.82 | PUE:1.0992 | Viol:   0.0 | Cool:7.48kW | T_cold:23.12°C
+11277.1s 656 [  355,000] R:  -105.42 | PUE:1.0988 | Viol:   0.0 | Cool:7.45kW | T_cold:23.21°C
+11307.5s 657 [  360,000] R:  -104.86 | PUE:1.0984 | Viol:   0.0 | Cool:7.41kW | T_cold:23.33°C
+11338.1s 658 [  365,000] R:  -105.49 | PUE:1.0990 | Viol:   0.0 | Cool:7.45kW | T_cold:23.16°C
+11368.9s 659 [  370,000] R:  -106.03 | PUE:1.0995 | Viol:   0.0 | Cool:7.49kW | T_cold:23.05°C
+11399.6s 660 [  375,000] R:  -107.47 | PUE:1.1011 | Viol:   0.0 | Cool:7.59kW | T_cold:22.71°C
+11430.4s 661 [  380,000] R:  -107.30 | PUE:1.1008 | Viol:   0.0 | Cool:7.58kW | T_cold:22.75°C
+11461.9s 662 [  385,000] R:  -106.29 | PUE:1.0999 | Viol:   0.0 | Cool:7.51kW | T_cold:22.95°C
+11493.1s 663 [  390,000] R:  -108.91 | PUE:1.1025 | Viol:   0.0 | Cool:7.69kW | T_cold:22.44°C
+11523.4s 664 [  395,000] R:  -108.15 | PUE:1.1018 | Viol:   0.0 | Cool:7.64kW | T_cold:22.58°C
+11554.2s 665 [  400,000] R:  -105.86 | PUE:1.0994 | Viol:   0.0 | Cool:7.48kW | T_cold:23.07°C
+11585.2s 666 [  405,000] R:  -106.42 | PUE:1.1003 | Viol:   0.0 | Cool:7.51kW | T_cold:22.98°C
+11616.0s 667 [  410,000] R:  -107.40 | PUE:1.1010 | Viol:   0.0 | Cool:7.58kW | T_cold:22.83°C
+11647.1s 668 [  415,000] R:  -107.39 | PUE:1.1011 | Viol:   0.0 | Cool:7.58kW | T_cold:22.86°C
+11678.3s 669 [  420,000] R:  -104.99 | PUE:1.0986 | Viol:   0.0 | Cool:7.42kW | T_cold:23.36°C
+11709.3s 670 [  425,000] R:  -104.99 | PUE:1.0986 | Viol:   0.0 | Cool:7.42kW | T_cold:23.37°C
+11740.4s 671 [  430,000] R:  -109.86 | PUE:1.1028 | Viol:   0.0 | Cool:7.77kW | T_cold:22.86°C
+11771.9s 672 [  435,000] R:  -106.73 | PUE:1.1000 | Viol:   0.0 | Cool:7.54kW | T_cold:23.19°C
+11803.1s 673 [  440,000] R:  -105.73 | PUE:1.0990 | Viol:   0.0 | Cool:7.47kW | T_cold:23.46°C
+11833.7s 674 [  445,000] R:  -103.51 | PUE:1.0970 | Viol:   0.0 | Cool:7.31kW | T_cold:23.87°C
+11864.9s 675 [  450,000] R:  -102.76 | PUE:1.0964 | Viol:   0.0 | Cool:7.26kW | T_cold:24.02°C
+11895.8s 676 [  455,000] R:  -103.07 | PUE:1.0966 | Viol:   0.0 | Cool:7.28kW | T_cold:23.96°C
+11927.1s 677 [  460,000] R:  -102.76 | PUE:1.0964 | Viol:   0.0 | Cool:7.26kW | T_cold:24.07°C
+11958.2s 678 [  465,000] R:  -105.96 | PUE:1.0993 | Viol:   0.0 | Cool:7.49kW | T_cold:23.41°C
+11989.1s 679 [  470,000] R:  -102.90 | PUE:1.0964 | Viol:   0.0 | Cool:7.27kW | T_cold:24.08°C
+12019.9s 680 [  475,000] R:  -103.38 | PUE:1.0968 | Viol:   0.0 | Cool:7.31kW | T_cold:24.08°C
+12051.2s 681 [  480,000] R:  -103.25 | PUE:1.0966 | Viol:   0.0 | Cool:7.30kW | T_cold:24.14°C
+12082.5s 682 [  485,000] R:  -102.58 | PUE:1.0961 | Viol:   0.0 | Cool:7.25kW | T_cold:24.23°C
+12113.3s 683 [  490,000] R:  -103.25 | PUE:1.0967 | Viol:   0.0 | Cool:7.30kW | T_cold:24.00°C
+12144.2s 684 [  495,000] R:  -102.77 | PUE:1.0964 | Viol:   0.0 | Cool:7.26kW | T_cold:24.07°C
+12174.9s 685 [  500,000] R:  -102.79 | PUE:1.0964 | Viol:   0.0 | Cool:7.26kW | T_cold:24.08°C
+12174.9s 686 
+12174.9s 687 ✅ TD3 done in 50.8 min
+12175.3s 688 =================================================================
+12175.3s 689 DDPG | Papers 4, 6, 12 | Reference: shows TD3 improvement
+12175.3s 690 =================================================================
+12175.3s 691 No VecNormalize — raw env
+12195.3s 692 [    5,000] R:-20068.39 | PUE:1.0889 | Viol: 473.2 | Cool:6.67kW | T_cold:29.59°C
+12226.4s 693 [   10,000] R:-20128.73 | PUE:1.0889 | Viol: 472.0 | Cool:6.68kW | T_cold:29.59°C
+12257.6s 694 [   15,000] R:  -612.85 | PUE:1.3612 | Viol:   0.0 | Cool:26.75kW | T_cold:17.21°C
+12288.6s 695 [   20,000] R: -3514.75 | PUE:1.3159 | Viol: 298.6 | Cool:23.47kW | T_cold:25.76°C
+12319.8s 696 [   25,000] R: -3259.92 | PUE:1.2395 | Viol: 412.4 | Cool:18.00kW | T_cold:27.40°C
+12350.7s 697 [   30,000] R:  -227.11 | PUE:1.2085 | Viol:  22.0 | Cool:15.93kW | T_cold:24.61°C
+12382.2s 698 [   35,000] R:  -251.79 | PUE:1.2210 | Viol:  23.2 | Cool:16.66kW | T_cold:24.38°C
+12413.2s 699 [   40,000] R:  -226.31 | PUE:1.1706 | Viol:  97.8 | Cool:13.02kW | T_cold:26.01°C
+12444.3s 700 [   45,000] R:  -269.85 | PUE:1.2526 | Viol:   2.4 | Cool:19.05kW | T_cold:24.29°C
+12475.5s 701 [   50,000] R:  -278.22 | PUE:1.2537 | Viol:   1.6 | Cool:19.74kW | T_cold:24.29°C
+12506.4s 702 [   55,000] R:  -280.55 | PUE:1.2572 | Viol:   0.0 | Cool:19.91kW | T_cold:23.65°C
+12537.4s 703 [   60,000] R:  -265.06 | PUE:1.2406 | Viol:   0.0 | Cool:18.85kW | T_cold:24.02°C
+12568.5s 704 [   65,000] R:  -227.17 | PUE:1.2059 | Viol:   0.0 | Cool:16.16kW | T_cold:23.84°C
+12599.5s 705 [   70,000] R:  -198.81 | PUE:1.1665 | Viol:   0.0 | Cool:13.06kW | T_cold:22.21°C
+12630.4s 706 [   75,000] R:  -268.67 | PUE:1.2514 | Viol:   0.0 | Cool:18.56kW | T_cold:19.08°C
+12661.6s 707 [   80,000] R:  -294.61 | PUE:1.2655 | Viol:   0.0 | Cool:19.88kW | T_cold:19.85°C
+12692.8s 708 [   85,000] R:  -243.42 | PUE:1.2170 | Viol:   0.0 | Cool:16.60kW | T_cold:20.99°C
+12723.7s 709 [   90,000] R:  -367.09 | PUE:1.2802 | Viol:   0.0 | Cool:21.47kW | T_cold:19.21°C
+12754.6s 710 [   95,000] R:  -439.90 | PUE:1.3041 | Viol:   0.0 | Cool:22.85kW | T_cold:17.82°C
+12785.4s 711 [  100,000] R:  -485.13 | PUE:1.3332 | Viol:   0.0 | Cool:24.76kW | T_cold:17.69°C
+12816.2s 712 [  105,000] R:  -516.63 | PUE:1.3271 | Viol:   0.0 | Cool:24.59kW | T_cold:17.45°C
+12847.2s 713 [  110,000] R:-20090.46 | PUE:1.0889 | Viol: 475.6 | Cool:6.68kW | T_cold:29.59°C
+12877.9s 714 [  115,000] R:  -137.76 | PUE:1.1276 | Viol:   4.6 | Cool:9.64kW | T_cold:24.20°C
+12908.8s 715 [  120,000] R:  -262.58 | PUE:1.2466 | Viol:   9.0 | Cool:18.50kW | T_cold:24.30°C
+12939.6s 716 [  125,000] R:  -255.35 | PUE:1.2382 | Viol:   0.0 | Cool:18.06kW | T_cold:22.97°C
+12970.7s 717 [  130,000] R:  -154.80 | PUE:1.1453 | Viol:   0.0 | Cool:10.94kW | T_cold:23.58°C
+13001.8s 718 [  135,000] R:  -136.39 | PUE:1.1264 | Viol:   9.4 | Cool:9.39kW | T_cold:24.23°C
+13032.4s 719 [  140,000] R:  -164.69 | PUE:1.1546 | Viol:   0.0 | Cool:11.64kW | T_cold:23.66°C
+13063.5s 720 [  145,000] R:  -153.67 | PUE:1.1441 | Viol:   0.0 | Cool:10.85kW | T_cold:19.78°C
+13094.7s 721 [  150,000] R:  -138.11 | PUE:1.1310 | Viol:   0.0 | Cool:9.74kW | T_cold:22.06°C
+13125.7s 722 [  155,000] R:  -164.11 | PUE:1.1563 | Viol:   0.0 | Cool:11.56kW | T_cold:22.20°C
+13156.7s 723 [  160,000] R:  -170.05 | PUE:1.1595 | Viol:   0.0 | Cool:12.02kW | T_cold:20.97°C
+13187.7s 724 [  165,000] R:  -150.65 | PUE:1.1417 | Viol:   0.0 | Cool:10.64kW | T_cold:21.16°C
+13218.5s 725 [  170,000] R:  -151.79 | PUE:1.1423 | Viol:   0.0 | Cool:10.73kW | T_cold:20.56°C
+13249.2s 726 [  175,000] R:  -135.15 | PUE:1.1291 | Viol:   0.0 | Cool:9.52kW | T_cold:21.57°C
+13280.4s 727 [  180,000] R:  -137.13 | PUE:1.1326 | Viol:   0.0 | Cool:9.63kW | T_cold:22.78°C
+13311.9s 728 [  185,000] R:  -132.06 | PUE:1.1264 | Viol:   0.0 | Cool:9.29kW | T_cold:22.87°C
+13342.8s 729 [  190,000] R:  -142.19 | PUE:1.1359 | Viol:   0.0 | Cool:10.01kW | T_cold:23.00°C
+13373.1s 730 [  195,000] R:  -149.43 | PUE:1.1435 | Viol:   0.0 | Cool:10.51kW | T_cold:23.21°C
+13403.4s 731 [  200,000] R:  -157.19 | PUE:1.1495 | Viol:   0.0 | Cool:11.08kW | T_cold:23.51°C
+13434.1s 732 [  205,000] R:  -178.13 | PUE:1.1718 | Viol:   0.0 | Cool:12.52kW | T_cold:22.86°C
+13464.9s 733 [  210,000] R:  -149.49 | PUE:1.1434 | Viol:   0.0 | Cool:10.52kW | T_cold:23.26°C
+13495.8s 734 [  215,000] R:  -436.59 | PUE:1.3146 | Viol:   0.0 | Cool:23.55kW | T_cold:18.56°C
+13526.9s 735 [  220,000] R:  -192.81 | PUE:1.1856 | Viol:   0.0 | Cool:13.55kW | T_cold:22.61°C
+13557.9s 736 [  225,000] R:  -146.97 | PUE:1.1423 | Viol:   0.0 | Cool:10.32kW | T_cold:23.74°C
+13589.0s 737 [  230,000] R:  -144.60 | PUE:1.1379 | Viol:   0.0 | Cool:10.18kW | T_cold:23.56°C
+13620.1s 738 [  235,000] R:  -147.47 | PUE:1.1421 | Viol:   0.0 | Cool:10.36kW | T_cold:23.68°C
+13651.0s 739 [  240,000] R:  -195.79 | PUE:1.1725 | Viol:   0.0 | Cool:12.73kW | T_cold:23.12°C
+13681.8s 740 [  245,000] R:  -124.03 | PUE:1.1166 | Viol:   0.0 | Cool:8.76kW | T_cold:24.37°C
+13712.7s 741 [  250,000] R:  -128.77 | PUE:1.1209 | Viol:   0.0 | Cool:9.10kW | T_cold:24.72°C
+13743.5s 742 [  255,000] R:  -113.69 | PUE:1.1061 | Viol:   1.2 | Cool:8.04kW | T_cold:25.24°C
+13774.4s 743 [  260,000] R:  -198.36 | PUE:1.1955 | Viol:   0.2 | Cool:13.88kW | T_cold:23.89°C
+13805.3s 744 [  265,000] R:  -145.17 | PUE:1.1343 | Viol:   0.0 | Cool:10.28kW | T_cold:23.79°C
+13836.0s 745 [  270,000] R:  -109.21 | PUE:1.1018 | Viol:   4.4 | Cool:7.67kW | T_cold:25.51°C
+13866.6s 746 [  275,000] R:  -220.65 | PUE:1.1705 | Viol:  63.2 | Cool:13.04kW | T_cold:24.61°C
+13897.5s 747 [  280,000] R:  -121.10 | PUE:1.1137 | Viol:   0.6 | Cool:8.55kW | T_cold:24.41°C
+13928.0s 748 [  285,000] R:  -127.64 | PUE:1.1200 | Viol:   0.2 | Cool:9.01kW | T_cold:24.19°C
+13958.6s 749 [  290,000] R:  -115.87 | PUE:1.1083 | Viol:   0.0 | Cool:8.19kW | T_cold:24.33°C
+13988.9s 750 [  295,000] R:  -127.48 | PUE:1.1206 | Viol:   0.0 | Cool:8.99kW | T_cold:24.47°C
+14019.9s 751 [  300,000] R:  -163.13 | PUE:1.1500 | Viol:   0.0 | Cool:11.31kW | T_cold:23.48°C
+14051.0s 752 [  305,000] R:  -138.48 | PUE:1.1289 | Viol:   0.0 | Cool:9.80kW | T_cold:23.96°C
+14082.2s 753 [  310,000] R:  -138.14 | PUE:1.1283 | Viol:   0.0 | Cool:9.78kW | T_cold:24.15°C
+14113.2s 754 [  315,000] R:  -173.98 | PUE:1.1595 | Viol:   0.0 | Cool:12.35kW | T_cold:23.65°C
+14144.0s 755 [  320,000] R:  -464.77 | PUE:1.3320 | Viol:   0.0 | Cool:24.49kW | T_cold:19.23°C
+14175.0s 756 [  325,000] R:  -244.38 | PUE:1.2250 | Viol:   0.0 | Cool:16.84kW | T_cold:22.17°C
+14206.4s 757 [  330,000] R:  -215.60 | PUE:1.2015 | Viol:   0.0 | Cool:15.24kW | T_cold:23.01°C
+14237.9s 758 [  335,000] R:  -255.41 | PUE:1.2322 | Viol:   1.8 | Cool:18.06kW | T_cold:22.35°C
+14269.1s 759 [  340,000] R:  -245.16 | PUE:1.2268 | Viol:   0.0 | Cool:17.27kW | T_cold:22.90°C
+14300.4s 760 [  345,000] R:  -200.57 | PUE:1.1849 | Viol:   0.0 | Cool:13.96kW | T_cold:22.82°C
+14331.4s 761 [  350,000] R:  -223.01 | PUE:1.1966 | Viol:   0.0 | Cool:14.99kW | T_cold:21.49°C
+14362.4s 762 [  355,000] R:  -449.92 | PUE:1.1417 | Viol:  44.0 | Cool:10.53kW | T_cold:23.08°C
+14393.2s 763 [  360,000] R:  -196.80 | PUE:1.1793 | Viol:   0.0 | Cool:13.22kW | T_cold:20.83°C
+14424.0s 764 [  365,000] R:  -257.96 | PUE:1.2325 | Viol:   0.0 | Cool:17.30kW | T_cold:20.67°C
+14454.9s 765 [  370,000] R:  -192.45 | PUE:1.1814 | Viol:   1.8 | Cool:13.56kW | T_cold:22.25°C
+14485.6s 766 [  375,000] R:  -267.07 | PUE:1.1439 | Viol:  41.2 | Cool:10.70kW | T_cold:23.35°C
+14516.6s 767 [  380,000] R:  -143.78 | PUE:1.1320 | Viol:   0.0 | Cool:10.20kW | T_cold:24.19°C
+14547.7s 768 [  385,000] R:  -144.64 | PUE:1.1311 | Viol:   3.8 | Cool:10.23kW | T_cold:25.23°C
+14578.7s 769 [  390,000] R:  -115.99 | PUE:1.1081 | Viol:   0.0 | Cool:8.21kW | T_cold:24.90°C
+14609.8s 770 [  395,000] R:  -137.28 | PUE:1.1273 | Viol:   0.0 | Cool:9.72kW | T_cold:22.64°C
+14641.3s 771 [  400,000] R:  -147.26 | PUE:1.1356 | Viol:   0.0 | Cool:10.44kW | T_cold:21.85°C
+14672.5s 772 [  405,000] R:  -139.12 | PUE:1.1292 | Viol:   0.0 | Cool:9.85kW | T_cold:22.86°C
+14703.5s 773 [  410,000] R:  -146.11 | PUE:1.1360 | Viol:   0.0 | Cool:10.34kW | T_cold:21.51°C
+14734.5s 774 [  415,000] R:  -134.55 | PUE:1.1256 | Viol:   0.0 | Cool:9.52kW | T_cold:22.27°C
+14765.6s 775 [  420,000] R:  -124.25 | PUE:1.1155 | Viol:   0.0 | Cool:8.80kW | T_cold:23.63°C
+14796.5s 776 [  425,000] R:  -121.54 | PUE:1.1128 | Viol:   0.0 | Cool:8.60kW | T_cold:22.85°C
+14827.8s 777 [  430,000] R:  -144.29 | PUE:1.1366 | Viol:   0.0 | Cool:10.18kW | T_cold:22.55°C
+14859.3s 778 [  435,000] R:  -110.00 | PUE:1.1024 | Viol:   0.0 | Cool:7.78kW | T_cold:24.35°C
+14890.4s 779 [  440,000] R:  -142.90 | PUE:1.1298 | Viol:   0.0 | Cool:10.16kW | T_cold:24.12°C
+14921.4s 780 [  445,000] R:  -125.46 | PUE:1.1154 | Viol:   0.0 | Cool:8.90kW | T_cold:23.76°C
+14952.6s 781 [  450,000] R:  -113.28 | PUE:1.1058 | Viol:   0.0 | Cool:8.01kW | T_cold:24.79°C
+14983.6s 782 [  455,000] R:  -118.39 | PUE:1.1104 | Viol:   0.0 | Cool:8.38kW | T_cold:24.29°C
+15014.7s 783 [  460,000] R:  -110.91 | PUE:1.1034 | Viol:   0.0 | Cool:7.85kW | T_cold:23.87°C
+15045.9s 784 [  465,000] R:  -114.42 | PUE:1.1064 | Viol:   0.0 | Cool:8.10kW | T_cold:23.95°C
+15077.2s 785 [  470,000] R:  -109.55 | PUE:1.1024 | Viol:   0.0 | Cool:7.75kW | T_cold:23.42°C
+15108.1s 786 [  475,000] R:  -113.77 | PUE:1.1059 | Viol:   0.0 | Cool:8.05kW | T_cold:23.26°C
+15139.1s 787 [  480,000] R:  -115.54 | PUE:1.1082 | Viol:   0.2 | Cool:8.17kW | T_cold:24.49°C
+15170.5s 788 [  485,000] R:  -128.29 | PUE:1.1195 | Viol:   0.6 | Cool:9.07kW | T_cold:24.46°C
+15201.6s 789 [  490,000] R:  -146.30 | PUE:1.1348 | Viol:   0.4 | Cool:10.37kW | T_cold:24.72°C
+15232.8s 790 [  495,000] R:  -124.44 | PUE:1.1179 | Viol:   0.0 | Cool:8.78kW | T_cold:24.24°C
+15263.6s 791 [  500,000] R:  -127.76 | PUE:1.1218 | Viol:   0.2 | Cool:9.00kW | T_cold:24.25°C
+15263.6s 792 
+15263.6s 793 ✅ DDPG done in 51.5 min
+15263.8s 794 Final evaluation (20 episodes per algorithm)...
+15292.9s 795 ✅ PPO
+15303.1s 796 ✅ SAC
+15310.0s 797 ✅ TD3
+15316.7s 798 ✅ DDPG
+15316.7s 799 
+15316.7s 800 ==========================================================================================
+15316.7s 801 Algorithm             Reward       ±     PUE   PUE Δ%  Violations  Cooling kW  Savings%
+15316.7s 802 ==========================================================================================
+15316.7s 803 PID (Baseline)       -184.66    0.35  1.1688    +0.00%         0.0      13.113    +0.00%
+15316.7s 804 PPO                 -1644.18  184.84  1.0964    +6.19%       698.0       7.230   +44.86%
+15316.7s 805 SAC                  -104.09    0.58  1.0975    +6.10%         0.0       7.357   +43.90%
+15316.7s 806 TD3                  -103.16    0.38  1.0967    +6.16%         0.0       7.289   +44.41%
+15316.7s 807 DDPG                 -141.81   19.26  1.1362    +2.79%         0.3       9.952   +24.10%
+15316.7s 808 ==========================================================================================
+15318.6s 809 ✅ Fig 1 — Training curves
+15319.6s 810 ✅ Fig 2 — Comparison bar chart
+15319.8s 811 Best algorithm by reward: TD3
+15321.4s 812 ✅ Fig 3 — Rollout trace
+15322.0s 813 ✅ Fig 4 — Radar chart
+15322.2s 814 Algorithm                                                     Papers   Reward  Reward_std    PUE  PUE_reduction_%  Cooling_kW  Cooling_savings_%  Violations  Violations_std  T_cold_mean Train_min
+15322.2s 815 PID (Baseline)              Papers 2, 3, 9, 12 (all compared against PID)  -184.66        0.35 1.1688             0.00      13.113               0.00         0.0             0.0        24.64       N/A
+15322.2s 816 PPO          Paper 2 (Dupuis et al. — PPO on CFD digital twin) -1644.18      184.84 1.0964             6.19       7.230              44.86       698.0            13.3        26.02      59.1
+15322.2s 817 SAC           Papers 11, 14 (Phyllis, LyaSafe — SAC base algo)  -104.09        0.58 1.0975             6.10       7.357              43.90         0.0             0.0        24.15      91.7
+15322.2s 818 TD3 Papers 4, 7 (Li et al., Safari — deterministic off-policy)  -103.16        0.38 1.0967             6.16       7.289              44.41         0.0             0.0        23.99      50.8
+15322.2s 819 DDPG            Papers 4, 6, 12 (Li et al., Safari, offline RL)  -141.81       19.26 1.1362             2.79       9.952              24.10         0.3             0.6        23.87      51.5
+15322.2s 820 
+15322.2s 821 ✅ results_v6.csv saved to /kaggle/working/
+15322.2s 822 
+15322.2s 823 ============================================================
+15322.2s 824 ✅ v6 COMPLETE | Device: cuda
+15322.2s 825 PPO        : 1,000,000 env steps | 4 parallel envs
+15322.2s 826 SAC/TD3/DDPG: 500,000 env steps each
+15322.2s 827 No VecNormalize for off-policy algos (replay buffer integrity)
+15322.2s 828 All physics fixes applied — see v6 change table at top
+15322.2s 829 ============================================================
+15328.6s 830 /usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+15328.6s 831 cells[i][c] = re.sub('\\\\\|', '|', cell)
+15328.8s 832 /usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+15328.8s 833 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+15329.5s 834 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+15329.9s 835 [NbConvertApp] Writing 962707 bytes to __notebook__.ipynb
+15332.4s 836 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+15333.5s 837 [NbConvertApp] Support files will be in __results___files/
+15333.5s 838 [NbConvertApp] Making directory __results___files
+15333.5s 839 [NbConvertApp] Making directory __results___files
+15333.5s 840 [NbConvertApp] Making directory __results___files
+15333.5s 841 [NbConvertApp] Making directory __results___files
+15333.5s 842 [NbConvertApp] Writing 578522 bytes to __results__.html
